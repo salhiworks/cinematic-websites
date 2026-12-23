@@ -1,0 +1,62 @@
+{
+  "site": "veyrac",
+  "film": {
+    "frames": 300,
+    "minFrames": 96,
+    "quality": 74,
+    "minWidth": 1280,
+    "clips": 1,
+    "seconds": {
+      "min": 4,
+      "best": "8 to 15",
+      "max": 60
+    },
+    "desktop": {
+      "width": 1920,
+      "height": 1080
+    },
+    "phone": {
+      "width": 864,
+      "height": 1080,
+      "quality": 72,
+      "focus": [
+        [
+          0,
+          0.35
+        ],
+        [
+          0.28,
+          0.29
+        ],
+        [
+          0.5,
+          0.26
+        ],
+        [
+          0.76,
+          0.66
+        ],
+        [
+          1,
+          0.62
+        ]
+      ]
+    },
+    "background": null,
+    "chapters": [
+      0,
+      0.28,
+      0.52,
+      0.76,
+      1
+    ],
+    "chapterNames": [
+      "front",
+      "the air arrives",
+      "side",
+      "over the tail",
+      "the wake"
+    ],
+    "share": 0.52
+  }
+}

@@ -1,0 +1,6 @@
+Put your own video in this folder: one .mp4, .mov or .webm file, wide (16:9), about 10 seconds.
+
+Then tell Claude: "Use my video as the film of this website."
+
+Photos for the other pictures can go here too.
+Nothing in this folder is ever published.

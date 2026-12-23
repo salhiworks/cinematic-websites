@@ -1,0 +1,62 @@
+{
+  "site": "soglia",
+  "film": {
+    "frames": 300,
+    "minFrames": 96,
+    "quality": 74,
+    "minWidth": 1280,
+    "clips": 1,
+    "seconds": {
+      "min": 4,
+      "best": "8 to 15",
+      "max": 60
+    },
+    "desktop": {
+      "width": 1920,
+      "height": 1080
+    },
+    "phone": {
+      "width": 864,
+      "height": 1080,
+      "quality": 72,
+      "focus": [
+        [
+          0,
+          0.655
+        ],
+        [
+          0.25,
+          0.6
+        ],
+        [
+          0.5,
+          0.36
+        ],
+        [
+          0.75,
+          0.5
+        ],
+        [
+          1,
+          0.5
+        ]
+      ]
+    },
+    "background": null,
+    "chapters": [
+      0,
+      0.24,
+      0.5,
+      0.76,
+      1
+    ],
+    "chapterNames": [
+      "the ochre room",
+      "the first threshold",
+      "the pink room",
+      "the second threshold",
+      "the blue room"
+    ],
+    "share": 0
+  }
+}

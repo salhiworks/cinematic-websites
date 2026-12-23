@@ -1,0 +1,78 @@
+{
+  "site": "scansion",
+  "film": {
+    "frames": 330,
+    "minFrames": 96,
+    "quality": 58,
+    "minWidth": 1280,
+    "clips": 2,
+    "seconds": {
+      "min": 4,
+      "best": "8 to 15",
+      "max": 60
+    },
+    "desktop": {
+      "width": 1920,
+      "height": 1080
+    },
+    "phone": {
+      "width": 864,
+      "height": 1080,
+      "quality": 56,
+      "focus": [
+        [
+          0,
+          0.5
+        ],
+        [
+          0.45,
+          0.5
+        ],
+        [
+          0.56,
+          0.32
+        ],
+        [
+          0.625,
+          0.32
+        ],
+        [
+          0.69,
+          0.7
+        ],
+        [
+          0.77,
+          0.5
+        ],
+        [
+          0.88,
+          0.5
+        ],
+        [
+          1,
+          0.68
+        ]
+      ]
+    },
+    "background": null,
+    "chapters": [
+      0,
+      0.05,
+      0.2,
+      0.39,
+      0.605,
+      0.84,
+      1
+    ],
+    "chapterNames": [
+      "the bench",
+      "the plate",
+      "the wheels",
+      "the heart",
+      "the case",
+      "the face",
+      "the dial"
+    ],
+    "share": 1
+  }
+}

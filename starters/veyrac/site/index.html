@@ -1,0 +1,184 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Veyrac Sillage: an electric grand tourer drawn in moving air</title>
+<meta name="description" content="Sillage is a two-door electric grand tourer with no wing and no vents. Its long tail lets the air close quietly behind it. Built to order.">
+<meta name="theme-color" content="#14171A">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Veyrac Sillage: the shape the air keeps">
+<meta property="og:description" content="An electric grand tourer drawn in moving air. Built to order.">
+<meta property="og:image" content="https://example.com/film/share.jpg">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="film/poster-desktop.webp" media="(min-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="film/poster-phone.webp" media="(max-aspect-ratio: 4/5)">
+<link rel="stylesheet" href="css/site.css">
+<script>
+  document.documentElement.classList.add('js');
+  // Fetch the headline font early. Not when the page is opened as a file: browsers refuse that.
+  if (location.protocol !== 'file:') document.head.append(Object.assign(document.createElement('link'), { rel: 'preload', as: 'font', type: 'font/woff2', crossOrigin: '', href: 'fonts/mona-sans-latin-standard-normal.woff2' }));
+</script>
+</head>
+<body>
+<a class="skip" href="#shape">Skip the film</a>
+
+<main>
+  <section class="film" id="start" data-film aria-label="The car turns in a wind tunnel as you scroll">
+    <div class="stage">
+      <picture class="poster"><source media="(max-aspect-ratio: 4/5)" srcset="film/poster-phone.webp"><img src="film/poster-desktop.webp" alt="An oxblood red two-door car in a pale grey wind tunnel, seen from the front corner" width="1920" height="1080"></picture>
+      <canvas aria-hidden="true"></canvas>
+
+      <div class="cue hero" data-cue="0 0.13" data-cue-tall="0 0.17">
+        <h1>The shape<br>the air keeps.</h1>
+        <p>Sillage is an electric grand tourer. Two doors, four paints, forty cars a year.</p>
+      </div>
+      <div class="cue side" data-cue="0.19 0.34" data-cue-tall="0.19 0.4">
+        <h2>We drew it in moving air.</h2>
+        <p>We ran smoke over a clay model for fourteen months. Where the smoke broke, we took clay away. Where it held, we stopped.</p>
+      </div>
+      <div class="cue word" data-cue="0.42 0.63" data-cue-tall="0.42 0.67">
+        <p class="stretch" data-stretch>Sillage</p>
+        <p class="means">Named for the line a ship leaves in the water after it has gone.</p>
+      </div>
+      <div class="cue side tail" data-cue="0.7 0.84" data-cue-tall="0.69 0.87">
+        <h2>A long tail, so the air can close.</h2>
+        <p>Where most cars end, Sillage continues for another arm’s length. The wake is narrow, so there is less to hear.</p>
+      </div>
+      <div class="cue last" data-cue="0.9 1" data-cue-tall="0.89 1">
+        <h2>Nothing is left behind it.</h2>
+        <a class="button" href="#order">Commission yours</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="shape" id="shape" aria-labelledby="shape-title">
+    <h2 id="shape-title">Three places where the air has work to do.</h2>
+    <figure class="a"><img src="images/nose.webp" alt="The low, closed nose with a narrow white lamp at each side" width="1200" height="1500" loading="lazy">
+      <figcaption><strong>The nose parts it.</strong> A closed face and two narrow lamps. An electric motor needs little cooling, so the only opening is low, under the edge.</figcaption></figure>
+    <figure class="b"><img src="images/wheel.webp" alt="A closed red wheel disc with a line of smoke passing over it" width="1200" height="1500" loading="lazy">
+      <figcaption><strong>The wheels stay out of it.</strong> Closed discs, painted with the body. They come off with one key.</figcaption></figure>
+    <figure class="c"><img src="images/tail.webp" alt="The long tail with a single red light, smoke lines closing behind it" width="1200" height="1500" loading="lazy">
+      <figcaption><strong>The tail puts it back.</strong> Upper and lower air meet again at one edge, a hand’s width behind the light.</figcaption></figure>
+  </section>
+
+  <section class="colour" id="colours" aria-labelledby="colour-title">
+    <div class="wall" data-wall>
+      <img class="is-under" src="images/finish-oxblood.webp" data-finish="Oxblood" alt="Sillage in Oxblood, side view" width="2000" height="1125" loading="lazy">
+      <img src="images/finish-ink.webp" data-finish="Night ink" alt="Sillage in Night ink, side view" width="2000" height="1125" loading="lazy">
+      <img src="images/finish-chalk.webp" data-finish="Chalk" alt="Sillage in Chalk, side view" width="2000" height="1125" loading="lazy">
+      <img src="images/finish-lichen.webp" data-finish="Lichen" alt="Sillage in Lichen, side view" width="2000" height="1125" loading="lazy">
+      <div class="sizes" data-sizes hidden>
+        <p class="len"><span>4,870 mm</span></p>
+        <p class="base"><span>2,910 mm between the wheels</span></p>
+        <p class="tall"><span>1,260 mm</span></p>
+      </div>
+    </div>
+    <div class="top-line">
+      <h2 id="colour-title">Four paints</h2>
+      <button type="button" class="line-button" data-measure aria-pressed="false">Show dimensions</button>
+    </div>
+    <fieldset data-colours>
+      <legend class="hide">Choose a paint</legend>
+      <label style="--c:#6d1219"><input type="radio" name="paint" value="Oxblood" checked><span>Oxblood</span><small>Nine thin coats over copper</small></label>
+      <label style="--c:#12182b"><input type="radio" name="paint" value="Night ink"><span>Night ink</span><small>Black until the sun is on it</small></label>
+      <label style="--c:#d9d1c1"><input type="radio" name="paint" value="Chalk"><span>Chalk</span><small>Ground limestone, matt seal</small></label>
+      <label style="--c:#74856d"><input type="radio" name="paint" value="Lichen"><span>Lichen</span><small>Grey in rain, green in light</small></label>
+    </fieldset>
+  </section>
+
+  <section class="cabin" id="cabin" aria-labelledby="cabin-title">
+    <img src="images/cabin.webp" alt="The cabin with grey wool seats, an oxblood leather wheel and a thin amber light along the dash" width="2000" height="1125" loading="lazy">
+    <div>
+      <h2 id="cabin-title">Inside, you hear yourself.</h2>
+      <p>There is no screen in front of the passenger. Speed and charge are shown on a strip of light that runs from door to door. It is dark until you ask.</p>
+      <dl>
+        <div><dt>Seats</dt><dd>Undyed wool over a pressed frame</dd></div>
+        <div><dt>Wheel and spine</dt><dd>Oxblood leather, sewn by one person</dd></div>
+        <div><dt>Floor</dt><dd>Wool felt that lifts out for washing</dd></div>
+        <div><dt>Luggage</dt><dd>Two cases behind the seats, a third under the tail</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="figures" aria-labelledby="figures-title">
+    <h2 id="figures-title">The figures we are working to</h2>
+    <ul>
+      <li><strong>0.19</strong><span>drag coefficient</span></li>
+      <li><strong>620 km</strong><span>between charges</span></li>
+      <li><strong>1,790 kg</strong><span>with two people’s luggage</span></li>
+      <li><strong>22 min</strong><span>from a tenth to four fifths of a charge</span></li>
+    </ul>
+    <p>These are design targets for the first cars. The measured values will be printed on this page when testing ends, whatever they are.</p>
+  </section>
+
+  <section class="road" aria-label="On the road">
+    <img src="images/causeway.webp" alt="The red car alone on a narrow road across calm water at dusk" width="2400" height="1029" loading="lazy">
+    <p>For the long way round.</p>
+  </section>
+
+  <section class="making" id="making" aria-labelledby="making-title">
+    <h2 id="making-title">From first letter to key: eleven months</h2>
+    <ol>
+      <li style="--months:1"><b>1 month</b><h3>You choose</h3><p>One visit or one long call. Paint, wool, leather and how you sit.</p></li>
+      <li style="--months:3"><b>3 months</b><h3>We build the frame</h3><p>Folded aluminium, bonded and riveted by two people. You receive a photograph every Friday.</p></li>
+      <li style="--months:4"><b>4 months</b><h3>The body goes on</h3><p>Nineteen panels are shaped on wood, then fitted until a sheet of paper slides evenly around every gap.</p></li>
+      <li style="--months:2"><b>2 months</b><h3>Paint</h3><p>Nine coats, with a week of rest between the last three.</p></li>
+      <li style="--months:1"><b>1 month</b><h3>The road</h3><p>We drive it a thousand kilometres, fix what we find, and hand it over.</p></li>
+    </ol>
+  </section>
+
+  <section class="ask-first" id="questions" aria-labelledby="questions-title">
+    <h2 id="questions-title">Before you write</h2>
+    <div>
+      <details><summary>What does it cost?</summary><p>From €214,000 before tax. Paint is included. A colour of your own adds about €9,000, because we mix and test it first.</p></details>
+      <details><summary>How many do you build?</summary><p>Forty a year. It is the number our workshop can finish without hurrying.</p></details>
+      <details><summary>Where can I have it serviced?</summary><p>A mechanic comes to you once a year with a van. For larger work we collect the car and leave you another.</p></details>
+      <details><summary>Can I use any charging station?</summary><p>Yes. Sillage uses the standard plug of the country you live in, and we fit a wall charger at home before delivery.</p></details>
+      <details><summary>Is a deposit needed?</summary><p>Not to talk. When your drawing is signed, a tenth of the price reserves your month in the workshop.</p></details>
+    </div>
+  </section>
+
+  <section class="order" id="order" aria-labelledby="order-title">
+    <h2 id="order-title">Commission yours</h2>
+    <p class="terms"><strong>From €214,000 before tax.</strong> Forty cars a year, eleven months from your letter to your key. Writing to us costs nothing and commits you to nothing.</p>
+    <form data-enquiry="Commission" action="#order" method="post">
+      <p><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></p>
+      <p><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required></p>
+      <p><label for="f-paint">Paint</label><select id="f-paint" name="paint" data-pick><option>Oxblood</option><option>Night ink</option><option>Chalk</option><option>Lichen</option><option>A colour of my own</option></select></p>
+      <p><label for="f-place">City</label><input id="f-place" name="city" autocomplete="address-level2"></p>
+      <p class="wide"><label for="f-text">Where would you drive it first? (optional)</label><textarea id="f-text" name="message" rows="2"></textarea></p>
+      <p class="trap" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></p>
+      <p class="wide send"><button class="button" type="submit">Send the letter</button><span class="answer" data-answer role="status"></span></p>
+    </form>
+    <ul class="contact"><li><a data-contact="email"></a></li><li><a data-contact="phone"></a></li><li><a data-contact="instagram">Instagram</a></li><li><a data-contact="youtube">YouTube</a></li></ul>
+  </section>
+</main>
+
+<footer class="end">
+  <nav aria-label="Footer"><ul><li><a href="#shape">Shape</a></li><li><a href="#colours">Paint</a></li><li><a href="#cabin">Cabin</a></li><li><a href="#making">Making</a></li><li><a href="#questions">Questions</a></li><li><a href="#order">Commission</a></li></ul></nav>
+  <p class="wake" aria-hidden="true"><i>V</i><i>e</i><i>y</i><i>r</i><i>a</i><i>c</i></p>
+  <p class="note" data-note>Veyrac is a fictional car maker, made as a demonstration website.</p>
+</footer>
+
+<header class="bar" data-bar>
+  <span class="light" data-light aria-hidden="true"></span>
+  <a class="mark" href="#start" aria-label="Veyrac, back to the start"><i>V</i><i>e</i><i>y</i><i>r</i><i>a</i><i>c</i></a>
+  <nav id="links" aria-label="Main">
+    <a href="#shape">Shape</a>
+    <a href="#colours">Paint</a>
+    <a href="#cabin">Cabin</a>
+    <a href="#making">Making</a>
+    <a href="#questions">Questions</a>
+  </nav>
+  <a class="go" href="#order">Commission</a>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="links" data-menu>Menu</button>
+</header>
+
+<script src="js/settings.js"></script>
+<script src="film/film.js"></script>
+<script src="js/film.js"></script>
+<script src="js/form.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

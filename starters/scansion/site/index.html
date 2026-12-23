@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Scansion: a hand-wound watch, read like a line of verse</title>
+<meta name="description" content="Demi-Jour is a hand-wound watch by Scansion. Twelve folded planes, one bar and two blue hands. Three editions, made one at a time, with a line of your own on the back.">
+<meta name="theme-color" content="#161514">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Scansion: a watch read like a line of verse">
+<meta property="og:description" content="Demi-Jour, a hand-wound watch. Twelve folded planes, one bar and two blue hands.">
+<meta property="og:image" content="https://example.com/film/share.jpg">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="film/poster-desktop.webp" media="(min-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="film/poster-phone.webp" media="(max-aspect-ratio: 4/5)">
+<link rel="stylesheet" href="css/site.css">
+<script>
+  document.documentElement.classList.add('js');
+  // Fetch the headline font early. Not when the page is opened as a file: browsers refuse that.
+  if (location.protocol !== 'file:') document.head.append(Object.assign(document.createElement('link'), { rel: 'preload', as: 'font', type: 'font/woff2', crossOrigin: '', href: 'fonts/cardo-latin-400-normal.woff2' }));
+</script>
+</head>
+<body>
+<a class="skip" href="#editions">Skip the film</a>
+
+<header class="mast" data-top>
+  <a class="wordmark" href="#start" aria-label="Scansion, back to the start">Scansion</a>
+  <a class="see" href="#viewing">See one</a>
+  <button type="button" class="menu" aria-expanded="false" aria-controls="links" data-menu>Menu</button>
+  <nav id="links" aria-label="Main">
+    <a href="#editions">Three editions</a>
+    <a href="#back">The back</a>
+    <a href="#making">Making</a>
+    <a href="#questions">Questions</a>
+  </nav>
+</header>
+
+<main>
+  <section class="film" id="start" data-film aria-label="A watch laid out in parts on a long bench. The camera moves along it as you scroll">
+    <div class="stage">
+      <div class="screen">
+        <picture class="poster"><source media="(max-aspect-ratio: 4/5)" srcset="film/poster-phone.webp"><img src="film/poster-desktop.webp" alt="A long felt bench in window light. On it, in order: a bare plate, brass wheels, a watch movement, an empty case with two blue hands, and the finished watch at the far end" width="1920" height="1080"></picture>
+        <canvas aria-hidden="true"></canvas>
+      </div>
+      <!-- Five bars, one for each part of the film. They fill as you scroll, and each one is a way to jump. -->
+      <nav class="metre" aria-label="The parts of the film" data-metre>
+        <a href="#start" data-go="1"><i></i><span>Plate</span></a>
+        <a href="#start" data-go="2"><i></i><span>Wheels</span></a>
+        <a href="#start" data-go="3"><i></i><span>Heart</span></a>
+        <a href="#start" data-go="4"><i></i><span>Case</span></a>
+        <a href="#start" data-go="5"><i></i><span>Face</span></a>
+      </nav>
+      <!-- In data-scan, ^ marks a syllable you stress when you read aloud, and · splits a word. site.js draws the bars from that. -->
+      <div class="lines">
+        <div class="cue" data-cue="0 0.095"><h1 class="verse" data-scan="A ^watch read ^like a ^line of ^verse.">A watch read like a line of verse.</h1></div>
+        <div class="cue" data-cue="0.1 0.225"><h2 class="verse" data-scan="The ^plate is ^bare, and ^ev·ery ^hole is ^planned.">The plate is bare, and every hole is planned.</h2></div>
+        <div class="cue" data-cue="0.23 0.395"><h2 class="verse" data-scan="Brass ^wheels are ^laid in ^or·der, ^large to ^small.">Brass wheels are laid in order, large to small.</h2></div>
+        <div class="cue" data-cue="0.4 0.555"><h2 class="verse" data-scan="The ^bal·ance ^swings, and ^noth·ing ^else has ^moved.">The balance swings, and nothing else has moved.</h2></div>
+        <div class="cue" data-cue="0.56 0.725"><h2 class="verse" data-scan="An ^emp·ty ^case, and ^two blue ^hands that ^wait.">An empty case, and two blue hands that wait.</h2></div>
+        <div class="cue" data-cue="0.73 1"><h2 class="verse" data-scan="Twelve ^planes, one ^bar; the ^hour is ^read by ^light.">Twelve planes, one bar; the hour is read by light.</h2></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="piece" aria-labelledby="piece-title">
+    <h2 id="piece-title">Demi-Jour</h2>
+    <p>A hand-wound watch with no numbers. A window has none either, and you still know when it is late.</p>
+    <p>The dial is folded into twelve planes. Each one catches the window at its own angle, so every hour is a different grey. One steel bar marks the top. That is all there is to learn.</p>
+    <p class="next">From €7,800, seven months at the bench. <a href="#viewing">See one before you decide</a></p>
+  </section>
+
+  <section class="editions" id="editions" aria-labelledby="editions-title" data-editions>
+    <h2 id="editions-title">Three editions, <span data-now>all showing your time</span></h2>
+    <div class="trio">
+      <label><input type="radio" name="edition" value="Day" checked>
+        <span class="dial"><img src="images/day.webp" alt="Day: a pale silver dial in twelve folded planes on a grey strap" width="1440" height="1920" loading="lazy"><svg viewBox="0 0 300 400" aria-hidden="true" data-hands="#12357e"></svg></span>
+        <span class="about"><b>Day</b> Silver dial, blue hands, grey calf strap. <em>€7,800</em></span></label>
+      <label><input type="radio" name="edition" value="Midnight">
+        <span class="dial"><img src="images/midnight.webp" alt="Midnight: a dark blue dial in twelve folded planes on a navy strap" width="1440" height="1920" loading="lazy"><svg viewBox="0 0 300 400" aria-hidden="true" data-hands="#e4e6ea"></svg></span>
+        <span class="about"><b>Midnight</b> Blue dial, steel hands, navy calf strap. <em>€7,800</em></span></label>
+      <label><input type="radio" name="edition" value="Sand">
+        <span class="dial"><img src="images/sand.webp" alt="Sand: a cream dial in twelve folded planes on a natural leather strap" width="1440" height="1920" loading="lazy"><svg viewBox="0 0 300 400" aria-hidden="true" data-hands="#3a2a1c"></svg></span>
+        <span class="about"><b>Sand</b> Cream dial, brown hands, natural strap. <em>€7,950</em></span></label>
+    </div>
+  </section>
+
+  <section class="thin" aria-labelledby="thin-title">
+    <img src="images/side.webp" alt="The watch lying flat, seen from the side: a thin brushed steel case and a small round crown" width="1600" height="2000" loading="lazy">
+    <h2 id="thin-title">7.4 millimetres, glass included</h2>
+    <p>It goes under a cuff and stays there. The case is 38 mm across, in steel that is brushed by hand so that it can be brushed again in twenty years.</p>
+  </section>
+
+  <section class="back" id="back" aria-labelledby="back-title">
+    <div class="engraved">
+      <img src="images/back.webp" alt="The back of the watch: a steel ring around a window that shows the movement, its brass balance wheel and blue screws" width="1600" height="2000" loading="lazy">
+      <svg viewBox="0 0 800 1000" aria-hidden="true"><path id="ring" fill="none" d="M400 720A219 219 0 0 1 400 282A219 219 0 0 1 400 720"/><text><textPath href="#ring" startOffset="50%" text-anchor="middle" data-engraving>and the light moves on without us</textPath></text></svg>
+    </div>
+    <div class="say">
+      <h2 id="back-title">Your line goes on the back</h2>
+      <p>The front has no words. The back has room for some of yours: a name, a date, a line somebody said. We cut it by hand after you have seen a drawing.</p>
+      <p class="own"><label for="own-line">Try your line</label><input id="own-line" maxlength="56" value="and the light moves on without us" autocomplete="off" data-own></p>
+      <dl>
+        <div><dt>Movement</dt><dd>Hand-wound, 17 jewels, 2.8 mm high</dd></div>
+        <div><dt>Winding</dt><dd>Thirty turns, every second morning</dd></div>
+        <div><dt>Rate</dt><dd>21,600 beats an hour</dd></div>
+        <div><dt>Water</dt><dd>Rain and washing up. Not the sea</dd></div>
+        <div><dt>Lug width</dt><dd>20 mm, any strap you like</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="making" id="making" aria-labelledby="making-title">
+    <h2 id="making-title">One person makes your watch, from the first line to the last</h2>
+    <div>
+      <p>There are four of us at one bench. Whoever starts your watch also finishes it, and signs the inside of the case where only the next watchmaker will read it.</p>
+      <p>That is slow. We finish about forty watches a year, and yours takes seven months. We send three photographs on the way: the plate, the movement when it first runs, and the dial.</p>
+      <p>When it needs a service, in six or seven years, it goes back to the same person if they are still here. We plan to be.</p>
+    </div>
+  </section>
+
+  <section class="questions" id="questions" aria-labelledby="questions-title">
+    <h2 id="questions-title">Fair questions</h2>
+    <div>
+      <details><summary>How do I tell the time without numbers?</summary><p>The bar is twelve. After that it works like every other watch, and you will be right to within a minute or two. If you need the second, this is not your watch.</p></details>
+      <details><summary>What happens when I forget to wind it?</summary><p>It stops after about two and a half days. Wind it, set it, and it goes on. Stopping does it no harm.</p></details>
+      <details><summary>How do I order?</summary><p>See one first, by video or at the bench. If you still like it, you pay a third when we begin, a third when the movement runs, and the rest when it is ready.</p></details>
+      <details><summary>Can I change my mind?</summary><p>Until the dial is cut, yes, and we return everything. After that we find it another owner and return what we can.</p></details>
+      <details><summary>Who can repair it?</summary><p>Any trained watchmaker. The movement is a plain hand-wound design, and we send drawings and parts to anybody who asks.</p></details>
+    </div>
+  </section>
+
+  <section class="viewing" id="viewing" aria-labelledby="viewing-title">
+    <h2 id="viewing-title">See one before you decide</h2>
+    <form data-enquiry="Viewing" action="#viewing" method="post">
+      <p><label for="f-edition">Edition</label><select id="f-edition" name="edition" data-edition-field><option>Day</option><option>Midnight</option><option>Sand</option></select></p>
+      <p><label for="f-how">How</label><select id="f-how" name="how"><option>By video, thirty minutes</option><option>At the bench</option></select></p>
+      <p><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></p>
+      <p><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required></p>
+      <p class="wide"><label for="f-line">Your line for the back (optional)</label><input id="f-line" name="line" maxlength="56" autocomplete="off" data-own></p>
+      <p class="trap" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></p>
+      <p class="wide send"><button type="submit">Ask for a viewing</button><span class="answer" data-answer role="status"></span></p>
+    </form>
+  </section>
+</main>
+
+<footer class="close">
+  <p class="verse" data-scan="And ^now the ^light has ^moved a ^lit·tle ^on." data-closing>And now the light has moved a little on.</p>
+  <div>
+    <ul><li><a data-contact="email"></a></li><li><a data-contact="phone"></a></li><li><a data-contact="instagram">Instagram</a></li><li><a data-contact="youtube">YouTube</a></li><li><a href="#start">Read it again</a></li></ul>
+    <p data-note>Scansion is a fictional watchmaker, made as a demonstration website.</p>
+  </div>
+</footer>
+
+<script src="js/settings.js"></script>
+<script src="film/film.js"></script>
+<script src="js/film.js"></script>
+<script src="js/form.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

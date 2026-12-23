@@ -1,0 +1,176 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Albora: an espresso machine for the first forty minutes of the day</title>
+<meta name="description" content="Albora is an espresso machine in brushed steel with a walnut handle. It warms up before you do. See the recipes, the measurements and the three colours.">
+<meta name="theme-color" content="#1a110c">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Albora: it is awake before you are">
+<meta property="og:description" content="An espresso machine in brushed steel with a walnut handle, in three colours.">
+<meta property="og:image" content="https://example.com/film/share.jpg">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="film/poster-desktop.webp" media="(min-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="film/poster-phone.webp" media="(max-aspect-ratio: 4/5)">
+<link rel="stylesheet" href="css/site.css">
+<script>
+  document.documentElement.classList.add('js');
+  // Fetch the headline font early. Not when the page is opened as a file: browsers refuse that.
+  if (location.protocol !== 'file:') document.head.append(Object.assign(document.createElement('link'), { rel: 'preload', as: 'font', type: 'font/woff2', crossOrigin: '', href: 'fonts/bodoni-moda-latin-standard-normal.woff2' }));
+</script>
+</head>
+<body>
+<a class="skip" href="#coffee">Skip the film</a>
+
+<main>
+  <section class="film" id="start" data-film aria-label="The first forty minutes of a morning, as you scroll">
+    <div class="stage">
+      <div class="reel">
+        <picture class="poster"><source media="(max-aspect-ratio: 4/5)" srcset="film/poster-phone.webp"><img src="film/poster-desktop.webp" alt="The Albora espresso machine on a stone counter before sunrise, in blue light" width="1920" height="1080"></picture>
+        <canvas aria-hidden="true"></canvas>
+      </div>
+      <h1 class="name cue" data-cue="0 0.1"><span>Albora</span></h1>
+      <p class="cue hello" data-cue="0 0.1">The espresso machine that is awake before you are.</p>
+
+      <div class="board" data-board>
+        <p class="clock" data-clock aria-hidden="true">05:52</p>
+        <ol>
+          <li data-cue="0.16 0.36"><h2>The sun finds the steel.</h2><p>Nobody has touched anything yet. The boiler has been warming since half past five.</p></li>
+          <li data-cue="0.38 0.56"><h2>Then it opens an eye.</h2><p>Three lights and one ring. Turn the ring for the strength, press it for the coffee. There is no app.</p></li>
+          <li data-cue="0.58 0.8"><h2>Two threads, no hurry.</h2><p>Nine bars, twenty-eight seconds. Long enough to find your other slipper.</p></li>
+        </ol>
+      </div>
+
+      <div class="cue morning" data-cue="0.9 1">
+        <h2>Now it is morning.</h2>
+        <p><a class="button" href="#order">Order one</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="coffee" id="coffee" aria-labelledby="coffee-title">
+    <h2 id="coffee-title">Short, right<br>or long?</h2>
+    <fieldset class="glasses" data-coffee>
+      <legend>Choose a glass</legend>
+      <img src="images/three.webp" alt="Three glasses in a row: a low dark ristretto, an espresso and a tall lighter lungo" width="2400" height="1350" loading="lazy">
+      <label><input type="radio" name="coffee" value="ristretto"><span lang="it">Ristretto</span></label>
+      <label><input type="radio" name="coffee" value="espresso" checked><span lang="it">Espresso</span></label>
+      <label><input type="radio" name="coffee" value="lungo"><span lang="it">Lungo</span></label>
+    </fieldset>
+    <div class="recipe" role="status">
+      <p data-says>The one you came for.</p>
+      <dl>
+        <div><dt>Coffee in</dt><dd data-r="in">18 g</dd></div>
+        <div><dt>Coffee out</dt><dd data-r="out">38 g</dd></div>
+        <div><dt>Time</dt><dd data-r="time">28 s</dd></div>
+        <div><dt>Grind</dt><dd data-r="grind">5 of 12</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="machine" id="machine" aria-labelledby="machine-title">
+    <figure>
+      <img src="images/front.webp" alt="Albora from the front: glass bean jar, black panel with three lights, steel dial, and a glass under the spouts" width="1500" height="1876" loading="lazy">
+      <p class="wide-mark" aria-hidden="true"><span>31 cm</span></p>
+      <p class="tall-mark" aria-hidden="true"><span>41 cm</span></p>
+    </figure>
+    <div>
+      <h2 id="machine-title">One arch,<br>everything under&nbsp;it.</h2>
+      <dl>
+        <div><dt>The&nbsp;jar</dt><dd>Holds 250 g of beans, about a fortnight for one person. The lid lifts off, there is no hinge to break.</dd></div>
+        <div><dt>The&nbsp;dial</dt><dd>Solid steel, turned from one bar. Turn it for the strength, press it for the coffee.</dd></div>
+        <div><dt>The&nbsp;handle</dt><dd>Walnut, oiled by hand. It gets darker where you hold it.</dd></div>
+        <div><dt>The&nbsp;wand</dt><dd>For milk, if you must. It wipes clean while it is warm.</dd></div>
+        <div><dt>The&nbsp;tray</dt><dd>Steel, deep, and it goes in the dishwasher.</dd></div>
+      </dl>
+      <p class="size">31 cm wide, 41 cm high, 36 cm deep, 11.4&nbsp;kg. The tank behind it holds 1.8&nbsp;litres. 1450&nbsp;W, 220 to 240&nbsp;V.</p>
+    </div>
+  </section>
+
+  <section class="colours" id="colours" aria-labelledby="colours-title" data-colours>
+    <h2 id="colours-title" class="hidden">The three colours</h2>
+    <div class="coats">
+      <img class="is-on" src="images/steel.webp" alt="Albora in brushed steel and ivory" width="2400" height="1350" loading="lazy" data-coat="Acciaio">
+      <img src="images/green.webp" alt="Albora in dark green enamel" width="2400" height="1350" loading="lazy" data-coat="Bosco">
+      <img src="images/red.webp" alt="Albora in brick red enamel" width="2400" height="1350" loading="lazy" data-coat="Mattone">
+    </div>
+    <fieldset>
+      <legend>Choose a colour</legend>
+      <label><input type="radio" name="coat" value="Acciaio" checked><span><b lang="it">Acciaio</b> brushed steel, €1,490</span></label>
+      <label><input type="radio" name="coat" value="Bosco"><span><b lang="it">Bosco</b> green enamel, €1,590</span></label>
+      <label><input type="radio" name="coat" value="Mattone"><span><b lang="it">Mattone</b> brick enamel, €1,590</span></label>
+    </fieldset>
+    <a class="button" href="#order">Order it in <span data-coat-name>Acciaio</span></a>
+  </section>
+
+  <section class="day" id="day" aria-labelledby="day-title">
+    <h2 id="day-title">A day with it</h2>
+    <ol>
+      <li><b>05:30</b><p>It starts to warm up, if you asked it to the night before. Ninety seconds is enough, but it likes to be early.</p></li>
+      <li><b>06:20</b><p>First coffee. The grinder is loud for six seconds. We tried to make it silent and the coffee was worse.</p></li>
+      <li><b>10:45</b><p>Somebody drops by. Two spouts, two glasses, one press.</p></li>
+      <li><b>13:30</b><p>After lunch, a lungo. Turn the ring to the right.</p></li>
+      <li><b>22:00</b><p>Pull out the tray, rinse it, leave it to dry. That is all the cleaning on a normal day.</p></li>
+      <li><b>Sundays</b><p>Drop one tablet in the filter and press the ring for five seconds. It washes itself while you read.</p></li>
+    </ol>
+  </section>
+
+  <section class="questions" id="questions" aria-labelledby="questions-title">
+    <h2 id="questions-title">Asked at the counter</h2>
+    <div>
+      <details><summary>Can I use coffee that is already ground?</summary><p>Yes. There is a small door behind the jar for one portion. It is handy for decaf.</p></details>
+      <details><summary>What if it breaks?</summary><p>Eleven parts wear out in time. All of them can be changed with one screwdriver, and we keep them for fifteen years. If you would rather not, send it back to us and we do it in a week.</p></details>
+      <details><summary>Does hard water harm it?</summary><p>It does harm every machine. A small light asks you for a new filter about every three months. Filters cost €9.</p></details>
+      <details><summary>Will it fit under my kitchen cupboards?</summary><p>It is 41 cm high and you need 10 cm more to fill the jar. Most cupboards hang at 50 cm or higher, but measure first.</p></details>
+      <details><summary>How long is the guarantee?</summary><p>Three years on everything, ten on the boiler.</p></details>
+    </div>
+  </section>
+
+  <section class="order" id="order" aria-labelledby="order-title">
+    <div class="pick"><img src="images/steel.webp" alt="" width="2400" height="1350" loading="lazy" data-order-picture></div>
+    <div>
+      <h2 id="order-title">One for your counter</h2>
+      <p>Tell us which one and where. We answer the same day with the total and a delivery date. You pay after that.</p>
+      <form data-enquiry="Order" action="#order" method="post">
+        <p><label for="f-coat">Colour</label><select id="f-coat" name="colour" data-coat-field><option>Acciaio</option><option>Bosco</option><option>Mattone</option></select></p>
+        <p><label for="f-usual">My usual</label><select id="f-usual" name="usual" data-usual><option>Ristretto</option><option selected>Espresso</option><option>Lungo</option></select></p>
+        <p><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></p>
+        <p><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required></p>
+        <p class="wide"><label for="f-town">Town and country</label><input id="f-town" name="town" autocomplete="address-level2" required></p>
+        <p class="trap" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></p>
+        <p class="wide send"><button class="button" type="submit">Ask for one</button><span class="answer" data-answer role="status"></span></p>
+      </form>
+    </div>
+  </section>
+</main>
+
+<footer class="night">
+  <picture><source media="(max-aspect-ratio: 4/5)" srcset="film/poster-phone.webp"><img src="film/poster-desktop.webp" alt="" width="1920" height="1080" loading="lazy"></picture>
+  <p class="tomorrow">Same time<br>tomorrow.</p>
+  <div>
+    <ul><li><a data-contact="email"></a></li><li><a data-contact="phone"></a></li><li><a data-contact="instagram">Instagram</a></li><li><a data-contact="youtube">YouTube</a></li><li><a href="#start">Back to 05:52</a></li></ul>
+    <p data-note>Albora is a fictional brand, made as a demonstration website.</p>
+  </div>
+</footer>
+
+<header class="counter" data-top>
+  <a class="mark" href="#start">Albora</a>
+  <button type="button" class="menu" aria-expanded="false" aria-controls="links" data-menu>Menu</button>
+  <nav id="links" aria-label="Main">
+    <a href="#coffee">Coffee</a>
+    <a href="#machine">Machine</a>
+    <a href="#colours">Colours</a>
+    <a href="#day">A day with it</a>
+    <a href="#questions">Questions</a>
+  </nav>
+  <a class="go" href="#order">Order one</a>
+</header>
+
+<script src="js/settings.js"></script>
+<script src="film/film.js"></script>
+<script src="js/film.js"></script>
+<script src="js/form.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

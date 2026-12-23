@@ -1,0 +1,191 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Serein: three products for skin, and everything that is in them</title>
+<meta name="description" content="Serein makes a serum, a milk and a cream. Short ingredient lists, every ingredient explained, and glass you keep and refill.">
+<meta name="theme-color" content="#D5E4E6">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Serein: rain from a clear sky">
+<meta property="og:description" content="A serum, a milk and a cream. Short lists, every ingredient explained, glass you keep.">
+<meta property="og:image" content="https://example.com/film/share.jpg">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="film/poster-desktop.webp" media="(min-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="film/poster-phone.webp" media="(max-aspect-ratio: 4/5)">
+<link rel="stylesheet" href="css/site.css">
+<script>
+  document.documentElement.classList.add('js');
+  // Fetch the headline font early. Not when the page is opened as a file: browsers refuse that.
+  if (location.protocol !== 'file:') document.head.append(Object.assign(document.createElement('link'), { rel: 'preload', as: 'font', type: 'font/woff2', crossOrigin: '', href: 'fonts/ysabeau-latin-wght-normal.woff2' }));
+</script>
+</head>
+<body>
+<a class="skip" href="#three">Skip the film</a>
+
+<header class="top" data-top>
+  <button class="menu" type="button" aria-haspopup="dialog" data-menu>Menu</button>
+  <a class="mark" href="#start" aria-label="Serein, back to the start">serein</a>
+  <a class="try" href="#samples">Samples</a>
+</header>
+
+<dialog class="links" aria-label="Menu" data-links>
+  <button type="button" data-close>Close</button>
+  <nav aria-label="Main">
+    <a href="#three">The three</a>
+    <a href="#inside">What is inside</a>
+    <a href="#when">Morning and evening</a>
+    <a href="#refill">Refill</a>
+    <a href="#questions">Questions</a>
+    <a href="#samples">Samples</a>
+  </nav>
+</dialog>
+
+<main>
+  <section class="film" id="start" data-film aria-label="The camera rises out of the serum as you scroll">
+    <div class="stage">
+      <picture class="poster"><source media="(max-aspect-ratio: 4/5)" srcset="film/poster-phone.webp"><img src="film/poster-desktop.webp" alt="Very close view of a clear, pale blue liquid with a few small bubbles" width="1920" height="1080"></picture>
+      <canvas aria-hidden="true"></canvas>
+
+      <div class="cue first" data-cue="0 0.15" data-cue-tall="0 0.2">
+        <h1>Rain from<br>a clear sky.</h1>
+        <p>Three things for skin, in glass you keep. Named after <i lang="fr">serein</i>, the fine rain that can fall just after sunset, when there is no cloud.</p>
+      </div>
+      <div class="cue mid" data-cue="0.19 0.32" data-cue-tall="0.23 0.48">
+        <h2>Mostly water.</h2>
+        <p>The other fourteen per cent keeps it where you put it.</p>
+      </div>
+      <div class="cue mid" data-cue="0.5 0.72" data-cue-tall="0.51 0.76">
+        <h2>Thin enough to disappear.</h2>
+        <p>A small pool in the palm covers a face. It is gone before you have closed the bottle.</p>
+      </div>
+      <div class="cue final" data-cue="0.83 1" data-cue-tall="0.79 1">
+        <h2>The serum</h2>
+        <p>Nine ingredients. 30 ml in glass you keep.</p>
+        <p class="buy"><a class="button" href="#samples" data-want="Serum">Try a sample</a><span>€58</span></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="three" id="three" aria-labelledby="three-title">
+    <h2 id="three-title">There are three. There will not be a fourth until one of them is wrong.</h2>
+    <div class="shore" data-shore>
+      <article class="is-open">
+        <img src="images/serum.webp" alt="The serum: a clear glass bottle of pale blue liquid standing in shallow water" width="1200" height="1500" loading="lazy">
+        <h3><button type="button" aria-expanded="true">Serum</button></h3>
+        <p class="size">30 ml, €58</p>
+        <div><p>Water that stays. For skin that feels tight an hour after washing.</p><p>A refill is €39.</p><a href="#samples" data-want="Serum">Try a sample</a></div>
+      </article>
+      <article>
+        <img src="images/milk.webp" alt="The milk: a tall glass bottle of pale pink cleansing milk standing in shallow water" width="1200" height="1500" loading="lazy">
+        <h3><button type="button" aria-expanded="false">Milk</button></h3>
+        <p class="size">120 ml, €34</p>
+        <div><p>Washes without foam. It takes off the day, and sunscreen, and leaves the rest alone.</p><p>A refill is €22.</p><a href="#samples" data-want="Milk">Try a sample</a></div>
+      </article>
+      <article>
+        <img src="images/cream.webp" alt="The cream: a low round glass jar of white cream standing in shallow water" width="1200" height="1500" loading="lazy">
+        <h3><button type="button" aria-expanded="false">Cream</button></h3>
+        <p class="size">50 ml, €64</p>
+        <div><p>A lid on the water. Rich when it is cold outside, and easy to leave out when it is not.</p><p>A refill is €44.</p><a href="#samples" data-want="Cream">Try a sample</a></div>
+      </article>
+    </div>
+  </section>
+
+  <section class="inside" id="inside" aria-labelledby="inside-title">
+    <h2 id="inside-title">Everything in the serum. Choose a word.</h2>
+    <p class="list" data-inside>
+      <button type="button" aria-pressed="true" data-part="86 %" data-does="Purified, and most of the bottle. We say so because most labels hope you will not notice.">Water,</button>
+      <button type="button" aria-pressed="false" data-part="6 %" data-does="From rapeseed. It draws water into the top layer of the skin and keeps it there.">glycerin,</button>
+      <button type="button" aria-pressed="false" data-part="3 %" data-does="From sugar cane. It keeps the serum from spoiling and helps it feel light.">pentylene glycol,</button>
+      <button type="button" aria-pressed="false" data-part="2 %" data-does="From sugar beet. It holds water, and takes the stickiness out of glycerin.">betaine,</button>
+      <button type="button" aria-pressed="false" data-part="2 %" data-does="Provitamin B5. It makes the surface of the skin feel softer.">panthenol,</button>
+      <button type="button" aria-pressed="false" data-part="0.5 %" data-does="Made by fermenting sugar. Without it, the serum would run off your hand.">xanthan gum,</button>
+      <button type="button" aria-pressed="false" data-part="0.3 %" data-does="The salt of hyaluronic acid. A little is enough. More only makes it sticky.">sodium hyaluronate,</button>
+      <button type="button" aria-pressed="false" data-part="0.1 %" data-does="Brings the serum to the same slight acidity as skin.">citric acid</button>
+      and
+      <button type="button" aria-pressed="false" data-part="0.1 %" data-does="From blue algae. It is the colour, and it does nothing else. We like the colour.">spirulina.</button>
+    </p>
+    <div class="does" aria-live="polite"><strong data-part-out>86 %</strong><p data-does-out>Purified, and most of the bottle. We say so because most labels hope you will not notice.</p></div>
+  </section>
+
+  <section class="skin" aria-labelledby="skin-title">
+    <img src="images/skin.webp" alt="A bare shoulder with visible pores and freckles, and one large drop of serum on it" width="2000" height="1333" loading="lazy">
+    <div>
+      <h2 id="skin-title">Skin has pores. We left them in the picture.</h2>
+      <p>No filter, no smoothing, no before and after. Creams make skin comfortable. They do not turn it into something else.</p>
+    </div>
+  </section>
+
+  <section class="when" id="when" aria-labelledby="when-title" data-when="morning">
+    <h2 id="when-title" class="hide">Morning and evening</h2>
+    <fieldset>
+      <legend class="hide">Choose a time of day</legend>
+      <label><input type="radio" name="when" value="morning" checked><span>Morning</span></label>
+      <label><input type="radio" name="when" value="evening"><span>Evening</span></label>
+    </fieldset>
+    <ol data-list="morning">
+      <li><h3>Water</h3><p class="time">10 seconds</p><p>Lukewarm, nothing else. If you washed last night, your face is clean.</p></li>
+      <li><h3>Serum</h3><p class="time">20 seconds</p><p>A pool the size of your little fingernail, on damp skin. Press, do not rub.</p></li>
+      <li><h3>Sunscreen</h3><p class="time">1 minute</p><p>We do not make one yet. Wear one anyway, from any brand you like.</p></li>
+    </ol>
+    <ol data-list="evening" hidden>
+      <li><h3>Milk</h3><p class="time">1 minute</p><p>On dry hands and a dry face. Take your time around the nose, then rinse.</p></li>
+      <li><h3>Serum</h3><p class="time">20 seconds</p><p>The same small pool, while your skin is still damp.</p></li>
+      <li><h3>Cream</h3><p class="time">30 seconds</p><p>As much as a pea. Leave it out on warm nights.</p></li>
+    </ol>
+  </section>
+
+  <section class="refill" id="refill" aria-labelledby="refill-title">
+    <img src="images/refill.webp" alt="The open glass bottle beside a plain aluminium refill flask on a stone ledge" width="2000" height="1333" loading="lazy">
+    <div>
+      <h2 id="refill-title">Keep the glass.</h2>
+      <p>The bottle is thick, and heavy, and made to stay. When it is empty, order the aluminium flask, pour it in, and send the flask back in the same box. The return stamp is already on it.</p>
+      <p>A refill costs about a third less, because you are not paying for the bottle twice.</p>
+    </div>
+  </section>
+
+  <section class="questions" id="questions" aria-labelledby="questions-title">
+    <h2 id="questions-title">Asked at the sink</h2>
+    <dl>
+      <div><dt>Is it perfumed?</dt><dd>No. It smells faintly of nothing, a bit like rain on a window.</dd></div>
+      <div><dt>Will it suit sensitive skin?</dt><dd>Often, because the lists are short. But skin differs, so try a sample on the inside of your arm for two days first. If you are being treated for a skin condition, ask your doctor before you change anything.</dd></div>
+      <div><dt>How long does a bottle last?</dt><dd>About eight weeks, morning and evening. Once open, use it within six months.</dd></div>
+      <div><dt>Do you test on animals?</dt><dd>No, and neither do the people we buy from.</dd></div>
+      <div><dt>What if I do not like it?</dt><dd>Send it back within sixty days, even if it is empty. We refund the price and ask one question: why.</dd></div>
+    </dl>
+  </section>
+
+  <section class="samples" id="samples" aria-labelledby="samples-title">
+    <div>
+      <h2 id="samples-title">Try it first.</h2>
+      <p>One sample is free, and lasts five days. Tell us which one and we will write to ask where to send it.</p>
+      <ul class="contact"><li><a data-contact="email"></a></li><li><a data-contact="phone"></a></li><li><a data-contact="instagram">Instagram</a></li><li><a data-contact="youtube">YouTube</a></li></ul>
+    </div>
+    <form data-enquiry="Sample" action="#samples" method="post">
+      <fieldset data-choose>
+        <legend>Which one?</legend>
+        <label><input type="radio" name="product" value="Serum" checked><span>Serum</span></label>
+        <label><input type="radio" name="product" value="Milk"><span>Milk</span></label>
+        <label><input type="radio" name="product" value="Cream"><span>Cream</span></label>
+      </fieldset>
+      <p><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></p>
+      <p><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required></p>
+      <p class="wide"><label for="f-text">How does your skin feel most days? (optional)</label><textarea id="f-text" name="message" rows="2"></textarea></p>
+      <p class="trap" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></p>
+      <p class="wide send"><button class="button" type="submit">Ask for the sample</button><span class="answer" data-answer role="status"></span></p>
+    </form>
+  </section>
+</main>
+
+<footer class="end">
+  <p class="pool" aria-hidden="true"><span data-word="serein">serein</span></p>
+  <p class="note" data-note>Serein is a fictional brand, made as a demonstration website. Its products do not exist and nothing here is advice about skin.</p>
+</footer>
+
+<script src="js/settings.js"></script>
+<script src="film/film.js"></script>
+<script src="js/film.js"></script>
+<script src="js/form.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

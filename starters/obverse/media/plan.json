@@ -1,0 +1,62 @@
+{
+  "site": "obverse",
+  "film": {
+    "frames": 240,
+    "minFrames": 96,
+    "quality": 74,
+    "minWidth": 1280,
+    "clips": 1,
+    "seconds": {
+      "min": 4,
+      "best": "8 to 15",
+      "max": 60
+    },
+    "desktop": {
+      "width": 1920,
+      "height": 1080
+    },
+    "phone": {
+      "width": 864,
+      "height": 1080,
+      "quality": 72,
+      "focus": [
+        [
+          0,
+          0.5
+        ],
+        [
+          0.42,
+          0.5
+        ],
+        [
+          0.84,
+          0.225
+        ],
+        [
+          1,
+          0.225
+        ]
+      ]
+    },
+    "background": "#E4E1DA",
+    "edge": [
+      0.03,
+      0.06
+    ],
+    "chapters": [
+      0,
+      0.29,
+      0.52,
+      0.88,
+      1
+    ],
+    "chapterNames": [
+      "the headphones",
+      "front view",
+      "coming apart",
+      "every part",
+      "every part, still"
+    ],
+    "share": 0.0
+  }
+}

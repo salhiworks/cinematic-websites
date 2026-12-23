@@ -1,0 +1,209 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Soglia: a chair, a table and a sofa for the space between rooms</title>
+<meta name="description" content="Soglia makes four pieces of furniture in walnut, travertine, leather and wool. See them in three rooms, and check on a plan that they fit yours.">
+<meta name="theme-color" content="#EDEBE5">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Soglia: furniture for the space between rooms">
+<meta property="og:description" content="Four pieces in walnut, travertine, leather and wool. Check on a plan that they fit your room.">
+<meta property="og:image" content="https://example.com/film/share.jpg">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="film/poster-desktop.webp" media="(min-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="film/poster-phone.webp" media="(max-aspect-ratio: 4/5)">
+<link rel="stylesheet" href="css/site.css">
+<script>
+  document.documentElement.classList.add('js');
+  // Fetch the headline font early. Not when the page is opened as a file: browsers refuse that.
+  if (location.protocol !== 'file:') document.head.append(Object.assign(document.createElement('link'), { rel: 'preload', as: 'font', type: 'font/woff2', crossOrigin: '', href: 'fonts/jost-latin-wght-normal.woff2' }));
+</script>
+</head>
+<body>
+<a class="skip" href="#chair">Skip the film</a>
+
+<header class="lintel" data-top>
+  <a class="mark" href="#start" aria-label="Soglia, back to the start">soglia</a>
+  <nav class="rooms" aria-label="The three rooms" data-rooms>
+    <a href="#chair" class="ochre">Chair</a>
+    <a href="#table" class="rose">Table</a>
+    <a href="#sofa" class="blue">Sofa</a>
+  </nav>
+  <button class="menu" type="button" aria-expanded="false" aria-controls="links" data-menu>Menu</button>
+  <nav class="links" id="links" aria-label="Main">
+    <a href="#fit">Will it fit?</a>
+    <a href="#making">Making</a>
+    <a href="#questions">Questions</a>
+    <a href="#visit">Visit us</a>
+  </nav>
+</header>
+
+<main>
+  <section class="film" id="start" data-film aria-label="You walk through three rooms as you scroll">
+    <div class="stage">
+      <picture class="poster"><source media="(max-aspect-ratio: 4/5)" srcset="film/poster-phone.webp"><img src="film/poster-desktop.webp" alt="A yellow room with a walnut and leather chair. Through two doorways you can see a rose room and a blue room" width="1920" height="1080"></picture>
+      <canvas aria-hidden="true"></canvas>
+      <div class="cue one" data-cue="0 0.14" data-cue-tall="0 0.24">
+        <h1>A room begins with a chair.</h1>
+        <p>Then there is a doorway, and another room behind it.</p>
+      </div>
+      <div class="cue two" data-cue="0.42 0.58" data-cue-tall="0.28 0.68">
+        <h2>Then a table to argue at.</h2>
+        <p>And three seats, because someone always brings a friend.</p>
+      </div>
+      <div class="cue three" data-cue="0.86 1" data-cue-tall="0.73 1">
+        <h2>Then somewhere to stay.</h2>
+        <p><a class="button" href="#visit">Come and sit on it</a></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="word" aria-labelledby="word-title">
+    <h2 id="word-title">Between two rooms there is a strip of floor that belongs to neither. We make furniture for both sides of it.</h2>
+  </section>
+
+  <section class="room ochre" id="chair" aria-labelledby="chair-title">
+    <div class="big" data-big><img src="images/chair.webp" alt="The chair from the front: a tan leather seat hanging between two quarter circles of walnut" width="1300" height="1626" loading="lazy"></div>
+    <div class="facts">
+      <h2 id="chair-title">The chair</h2>
+      <p class="lead">Two quarter circles and a strip of leather. Nothing else is holding you up.</p>
+      <fieldset class="skins" data-skins="Chair">
+        <legend>Leather</legend>
+        <label style="--c:#a8602c"><input type="radio" name="chair" value="Tan" data-img="images/chair.webp" data-alt="The chair from the front: a tan leather seat hanging between two quarter circles of walnut" checked><span>Tan</span></label>
+        <label style="--c:#2b2320"><input type="radio" name="chair" value="Black" data-img="images/chair-black.webp" data-alt="The same chair with a black-brown leather seat"><span>Black</span></label>
+        <label style="--c:#d9cbb2"><input type="radio" name="chair" value="Undyed" data-img="images/chair-undyed.webp" data-alt="The same chair with a pale, undyed leather seat"><span>Undyed</span></label>
+      </fieldset>
+      <dl>
+        <div><dt>Size</dt><dd data-size="78 82 74">78 × 82 × 74 cm</dd></div>
+        <div><dt>Made of</dt><dd>Solid walnut, saddle leather</dd></div>
+        <div><dt>Weight</dt><dd>19 kg</dd></div>
+        <div><dt>Price</dt><dd>€2,850</dd></div>
+      </dl>
+      <a class="button" href="#visit" data-ask="The chair">Ask about the chair</a>
+    </div>
+    <figure class="close"><img src="images/walnut.webp" alt="Close view of a walnut edge and a leather sleeve sewn around a wooden rod" width="1200" height="1200" loading="lazy"><figcaption>The leather is a sleeve. Pull the rod out and it comes off, for cleaning or for good.</figcaption></figure>
+  </section>
+
+  <section class="room rose" id="table" aria-labelledby="table-title">
+    <div class="big" data-big><img src="images/table.webp" alt="The round travertine table on a crossed base, with a walnut and leather stool on each side" width="1300" height="1626" loading="lazy"></div>
+    <div class="facts">
+      <h2 id="table-title">The table</h2>
+      <p class="lead">Round, so nobody sits at the head of it. The stools slide under until they disappear.</p>
+      <fieldset class="skins" data-skins="Table">
+        <legend>Stone</legend>
+        <label style="--c:#d8cab2"><input type="radio" name="table" value="Travertine" data-img="images/table.webp" data-alt="The round travertine table on a crossed base, with a walnut and leather stool on each side" checked><span>Travertine</span></label>
+        <label style="--c:#5d3a33"><input type="radio" name="table" value="Red marble" data-img="images/table-red.webp" data-alt="The same table in dark red marble with fine white veins"><span>Red marble</span></label>
+        <label style="--c:#3b403c"><input type="radio" name="table" value="Slate" data-img="images/table-slate.webp" data-alt="The same table in green-grey slate"><span>Slate</span></label>
+      </fieldset>
+      <dl>
+        <div><dt>Size</dt><dd data-size="140 140 73">140 × 140 × 73 cm</dd></div>
+        <div><dt>Stool</dt><dd data-size="44 40 45">44 × 40 × 45 cm</dd></div>
+        <div><dt>Weight</dt><dd>164 kg, in three parts</dd></div>
+        <div><dt>Price</dt><dd>€6,400 with three stools</dd></div>
+      </dl>
+      <a class="button" href="#visit" data-ask="The table">Ask about the table</a>
+    </div>
+    <figure class="close"><img src="images/travertine.webp" alt="Close view of the table edge with the natural holes and layers of the stone" width="1200" height="1200" loading="lazy"><figcaption>We leave the holes open. They were there before us.</figcaption></figure>
+  </section>
+
+  <section class="room blue" id="sofa" aria-labelledby="sofa-title">
+    <div class="big" data-big><img src="images/sofa.webp" alt="The end of a deep sofa in cream bouclé wool against a blue wall" width="1300" height="1626" loading="lazy"></div>
+    <div class="facts">
+      <h2 id="sofa-title">The sofa</h2>
+      <p class="lead">Three seats that are not joined. Take one away when somebody moves out.</p>
+      <fieldset class="skins" data-skins="Sofa">
+        <legend>Cloth</legend>
+        <label style="--c:#e6dfcf"><input type="radio" name="sofa" value="Milk bouclé" data-img="images/sofa.webp" data-alt="The end of a deep sofa in cream bouclé wool against a blue wall" checked><span>Milk bouclé</span></label>
+        <label style="--c:#b07f35"><input type="radio" name="sofa" value="Straw wool" data-img="images/sofa-straw.webp" data-alt="The same sofa in straw-yellow wool"><span>Straw wool</span></label>
+        <label style="--c:#8f4a42"><input type="radio" name="sofa" value="Clay wool" data-img="images/sofa-clay.webp" data-alt="The same sofa in clay-red wool"><span>Clay wool</span></label>
+      </fieldset>
+      <dl>
+        <div><dt>Size</dt><dd data-size="290 105 68">290 × 105 × 68 cm</dd></div>
+        <div><dt>Low table</dt><dd data-size="120 60 30">120 × 60 × 30 cm</dd></div>
+        <div><dt>Covers</dt><dd>Come off with one zip, wash at 30 degrees</dd></div>
+        <div><dt>Price</dt><dd>€8,200, low table €1,900</dd></div>
+      </dl>
+      <a class="button" href="#visit" data-ask="The sofa">Ask about the sofa</a>
+    </div>
+  </section>
+
+  <section class="fit" id="fit" aria-labelledby="fit-title">
+    <header>
+      <h2 id="fit-title">Will it fit?</h2>
+      <p>Set the size of your room, then move the pieces with your finger, your mouse or the arrow keys. Press R to turn one.</p>
+    </header>
+    <div class="tools">
+      <p><label for="r-w">Width <output data-out="w">640 cm</output></label><input type="range" id="r-w" min="260" max="1000" step="10" value="640" data-room="w"></p>
+      <p><label for="r-d">Depth <output data-out="d">440 cm</output></label><input type="range" id="r-d" min="260" max="800" step="10" value="440" data-room="d"></p>
+      <fieldset class="units"><legend>Measure in</legend>
+        <label><input type="radio" name="unit" value="cm" checked><span>Centimetres</span></label>
+        <label><input type="radio" name="unit" value="in"><span>Inches</span></label>
+      </fieldset>
+      <fieldset class="pieces" data-pieces><legend>In the room</legend>
+        <label><input type="checkbox" value="chair" checked><span>Chair</span></label>
+        <label><input type="checkbox" value="table"><span>Table</span></label>
+        <label><input type="checkbox" value="sofa" checked><span>Sofa</span></label>
+        <label><input type="checkbox" value="low" checked><span>Low table</span></label>
+      </fieldset>
+      <button type="button" class="line-button" data-turn>Turn the piece</button>
+    </div>
+    <div class="floor"><svg data-plan role="group" aria-label="Plan of your room"></svg></div>
+    <p class="verdict" data-verdict role="status"></p>
+  </section>
+
+  <section class="court" aria-labelledby="court-title">
+    <img src="images/court.webp" alt="A courtyard with a rose wall, a yellow wall, a shallow pool and the walnut chair in the sun" width="2400" height="1350" loading="lazy">
+    <h2 id="court-title">The door is open on Thursdays.</h2>
+  </section>
+
+  <section class="making" id="making" aria-labelledby="making-title">
+    <h2 id="making-title">Made after you ask</h2>
+    <div>
+      <p>We keep nothing in stock. When you order, a joiner in the next street picks the board and signs the underside. It takes nine weeks for the chair and fourteen for the table.</p>
+      <p>Two people bring it, put it where you want it and take the boxes away. If it does not feel right within thirty days, the same two people come back for it.</p>
+      <p>Joints are pegged, not glued, so every piece can be repaired by any good carpenter. We send the drawing if they ask.</p>
+    </div>
+  </section>
+
+  <section class="questions" id="questions" aria-labelledby="questions-title">
+    <h2 id="questions-title">At the door</h2>
+    <div>
+      <details><summary>Will the table go up my stairs?</summary><p>It travels in three parts. The heaviest is the top, 92 kg, carried on edge. If your stairs turn, send us a photograph and we will tell you honestly.</p></details>
+      <details><summary>Can I have another size?</summary><p>The table, yes, between 110 and 160 cm. The chair and the sofa only work at the size they are.</p></details>
+      <details><summary>Does travertine stain?</summary><p>Yes, a little, and lemon leaves a mark. We seal it once and send you a tin to do it again each year. Most people stop after the second year because they like the marks.</p></details>
+      <details><summary>Can I see samples first?</summary><p>Of course. We post up to five pieces of leather, cloth and wood in a box. Keep them.</p></details>
+      <details><summary>Where do you deliver?</summary><p>Anywhere in Europe with our own van. Elsewhere we work with a carrier and tell you the cost before you decide.</p></details>
+    </div>
+  </section>
+
+  <section class="visit" id="visit" aria-labelledby="visit-title">
+    <div><h2 id="visit-title">Come in, or write.</h2><p>The door is open every Thursday from ten until six. Tell us when you would like to come and we send you the address.</p></div>
+    <form data-enquiry="Visit" action="#visit" method="post">
+      <p><label for="f-about">It is about</label><select id="f-about" name="about" data-about><option>A visit on a Thursday</option><option>The chair</option><option>The table</option><option>The sofa</option><option>A box of samples</option></select></p>
+      <p><label for="f-choice">Material</label><input id="f-choice" name="material" data-choice placeholder="Not sure yet"></p>
+      <p><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></p>
+      <p><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required></p>
+      <p class="wide"><label for="f-text">Tell us about the room (optional)</label><textarea id="f-text" name="message" rows="3"></textarea></p>
+      <p class="trap" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></p>
+      <p class="wide send"><button class="button" type="submit">Send it</button><span class="answer" data-answer role="status"></span></p>
+    </form>
+  </section>
+</main>
+
+<footer class="end">
+  <div class="door"><div class="door"><p>soglia</p></div></div>
+  <div class="ground">
+    <ul><li><a href="#chair">Chair</a></li><li><a href="#table">Table</a></li><li><a href="#sofa">Sofa</a></li><li><a href="#fit">Will it fit?</a></li><li><a data-contact="email"></a></li><li><a data-contact="phone"></a></li><li><a data-contact="instagram">Instagram</a></li><li><a data-contact="youtube">YouTube</a></li></ul>
+    <p class="note" data-note>Soglia is a fictional furniture house, made as a demonstration website.</p>
+  </div>
+</footer>
+
+<script src="js/settings.js"></script>
+<script src="film/film.js"></script>
+<script src="js/film.js"></script>
+<script src="js/form.js"></script>
+<script src="js/plan.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+{
+  "id": "veyrac",
+  "name": "VEYRAC",
+  "brand": "Veyrac",
+  "version": "1.0.0",
+  "port": 4804,
+  "source": "https://profitstudio.app"
+}

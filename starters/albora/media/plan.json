@@ -1,0 +1,54 @@
+{
+  "site": "albora",
+  "film": {
+    "frames": 280,
+    "minFrames": 96,
+    "quality": 62,
+    "minWidth": 1280,
+    "clips": 2,
+    "seconds": {
+      "min": 4,
+      "best": "8 to 15",
+      "max": 60
+    },
+    "desktop": {
+      "width": 1920,
+      "height": 1080
+    },
+    "phone": {
+      "width": 864,
+      "height": 1080,
+      "quality": 60,
+      "focus": [
+        [
+          0,
+          0.48
+        ],
+        [
+          0.69,
+          0.48
+        ],
+        [
+          1,
+          0.74
+        ]
+      ]
+    },
+    "background": null,
+    "chapters": [
+      0,
+      0.263,
+      0.516,
+      0.68,
+      1
+    ],
+    "chapterNames": [
+      "before sunrise",
+      "first light",
+      "awake",
+      "the pour",
+      "the cup"
+    ],
+    "share": 0.72
+  }
+}
