@@ -1,0 +1,66 @@
+{
+  "site": "lysning",
+  "film": {
+    "frames": 280,
+    "minFrames": 96,
+    "quality": 42,
+    "minWidth": 1280,
+    "clips": 1,
+    "seconds": {
+      "min": 4,
+      "best": "8 to 15",
+      "max": 60
+    },
+    "desktop": {
+      "width": 1920,
+      "height": 1080
+    },
+    "phone": {
+      "width": 864,
+      "height": 1080,
+      "quality": 41,
+      "focus": [
+        [
+          0,
+          0.49
+        ],
+        [
+          0.46,
+          0.49
+        ],
+        [
+          0.55,
+          0.39
+        ],
+        [
+          0.66,
+          0.48
+        ],
+        [
+          0.8,
+          0.54
+        ],
+        [
+          1,
+          0.57
+        ]
+      ]
+    },
+    "background": null,
+    "chapters": [
+      0,
+      0.454,
+      0.549,
+      0.8,
+      1
+    ],
+    "chapterNames": [
+      "the gate and the car",
+      "the plank bridge",
+      "the black pond",
+      "the first lights",
+      "the clearing with four cabins"
+    ],
+    "share": 1
+  }
+}

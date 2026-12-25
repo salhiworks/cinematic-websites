@@ -1,6 +1,6 @@
 # Cinematic Websites
 
-Six complete websites, each built around one film that moves as you scroll. Plain HTML, CSS and JavaScript: nothing to install to look at them or to publish them.
+Eight complete websites, each built around one film that moves as you scroll. Plain HTML, CSS and JavaScript: nothing to install to look at them or to publish them.
 
 | Website | Made for | Live demo | Download |
 |---|---|---|---|
@@ -10,6 +10,8 @@ Six complete websites, each built around one film that moves as you scroll. Plai
 | [SCANSION](starters/scansion) | Watches, jewelry, instruments, cameras | [Open](https://cinematic-scansion-demo.vercel.app) | [scansion-1.0.0.tar.gz](https://github.com/salhiworks/cinematic-websites/releases/download/scansion-1.0.0/scansion-1.0.0.tar.gz) |
 | [OBVERSE](starters/obverse) | Electronics, tools, bags, anything with an inside worth showing | [Open](https://cinematic-obverse-demo.vercel.app) | [obverse-1.0.0.tar.gz](https://github.com/salhiworks/cinematic-websites/releases/download/obverse-1.0.0/obverse-1.0.0.tar.gz) |
 | [SOGLIA](starters/soglia) | Furniture, interiors, hotels, holiday homes | [Open](https://cinematic-soglia-demo.vercel.app) | [soglia-1.0.0.tar.gz](https://github.com/salhiworks/cinematic-websites/releases/download/soglia-1.0.0/soglia-1.0.0.tar.gz) |
+| [LYSNING](starters/lysning) | Cabins, small hotels, campsites, farms, places people travel to | [Open](https://cinematic-lysning-demo.vercel.app) | [lysning-1.0.0.tar.gz](https://github.com/salhiworks/cinematic-websites/releases/download/lysning-1.0.0/lysning-1.0.0.tar.gz) |
+| [DORMANCE](starters/dormance) | Florists, plants, gardens, tea, everything that needs time to open | [Open](https://cinematic-dormance-demo.vercel.app) | [dormance-1.0.0.tar.gz](https://github.com/salhiworks/cinematic-websites/releases/download/dormance-1.0.0/dormance-1.0.0.tar.gz) |
 
 ## Start
 

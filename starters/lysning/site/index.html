@@ -1,0 +1,237 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lysning: four cabins in a forest, reached on foot</title>
+<meta name="description" content="Four small cabins in a clearing, 2.1 kilometers from the nearest road. You leave the car at the gate and walk in. Book your nights here.">
+<meta name="theme-color" content="#12170F">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Lysning: leave the car, take the path">
+<meta property="og:description" content="Four small cabins in a forest, 2.1 kilometers from the nearest road. You walk in.">
+<meta property="og:image" content="https://example.com/film/share.jpg">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="film/poster-desktop.webp" media="(min-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="film/poster-phone.webp" media="(max-aspect-ratio: 4/5)">
+<link rel="stylesheet" href="css/site.css">
+<script>
+  document.documentElement.classList.add('js');
+  // Fetch the headline font early. Not when the page is opened as a file: browsers refuse that.
+  if (location.protocol !== 'file:') document.head.append(Object.assign(document.createElement('link'), { rel: 'preload', as: 'font', type: 'font/woff2', crossOrigin: '', href: 'fonts/libre-caslon-condensed-latin-wght-normal.woff2' }));
+</script>
+</head>
+<body>
+<a class="skip" href="#way">Skip the film</a>
+
+<header class="top" data-top>
+  <a class="name" href="#start" aria-label="Lysning, back to the gate">
+    <!-- The sign of the path: a ring that is open where you walk in. -->
+    <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M14.4 34.6A15.5 15.5 0 1 1 25.6 34.6"/></svg>
+    <span>Lysning</span>
+  </a>
+  <a class="nights" href="#stay">Book a cabin</a>
+  <button class="open" type="button" aria-haspopup="dialog" data-menu>Menu</button>
+</header>
+
+<!-- The menu is the walk through this page. The red line behind the words is drawn in site.js. -->
+<dialog class="menu" data-links aria-label="Menu">
+  <button class="close" type="button" data-close>Close</button>
+  <svg class="trail" aria-hidden="true" data-trail><path/></svg>
+  <nav aria-label="Main">
+    <a href="#way">The path</a>
+    <a href="#cabins">Four cabins</a>
+    <a href="#inside">Inside</a>
+    <a href="#year">Through the year</a>
+    <a href="#questions">Questions</a>
+    <a href="#stay">Book a cabin</a>
+  </nav>
+</dialog>
+
+<main>
+  <!-- The film. data-cue="from to": where on the scroll a line stands. -->
+  <section class="film" id="start" data-film aria-label="A flight along the footpath, from the gate to the clearing with four cabins">
+    <div class="stage">
+      <picture class="poster"><source media="(max-aspect-ratio: 4/5)" srcset="film/poster-phone.webp"><img src="film/poster-desktop.webp" alt="A parked car at a wooden gate, where a narrow footpath leads into a deep spruce forest" width="1920" height="1080"></picture>
+      <canvas aria-hidden="true"></canvas>
+      <div class="cue first" data-cue="0 0.13" data-cue-tall="0 0.16">
+        <h1>Leave the car.<br>Take the path.</h1>
+        <p>Four small cabins in a forest, 2.1&nbsp;kilometers from the nearest road. You walk in.</p>
+      </div>
+      <div class="cue" data-cue="0.24 0.37" data-cue-tall="0.24 0.42">
+        <h2>Ten minutes in,<br>the road is gone.</h2>
+        <p>What you hear now is the stream, and your own jacket.</p>
+      </div>
+      <div class="cue" data-cue="0.47 0.61" data-cue-tall="0.46 0.62">
+        <h2>Halfway.</h2>
+        <p>From here the phone has no signal. That was the idea.</p>
+      </div>
+      <div class="cue" data-cue="0.72 0.84" data-cue-tall="0.71 0.84">
+        <h2>Somebody has<br>lit the stove.</h2>
+        <p>We do that an hour before you arrive.</p>
+      </div>
+      <div class="cue last" data-cue="0.9 1" data-cue-tall="0.88 1">
+        <h2>Lysning<br>means clearing.</h2>
+        <p><a class="button" href="#stay">Book a cabin</a></p>
+      </div>
+      <!-- The path itself is the navigation of the film. Stations: data-km is the distance from the gate. -->
+      <nav class="route" aria-label="Along the path" data-route>
+        <svg viewBox="0 0 90 600" preserveAspectRatio="none" aria-hidden="true"><path class="ahead" d="M58 598C64 560 20 548 24 500C28 450 78 452 74 400C70 356 22 352 20 300C18 244 72 246 70 196C68 150 26 146 30 96C33 58 54 44 48 4"/><path class="behind" d="M58 598C64 560 20 548 24 500C28 450 78 452 74 400C70 356 22 352 20 300C18 244 72 246 70 196C68 150 26 146 30 96C33 58 54 44 48 4"/></svg>
+        <i class="you" data-you aria-hidden="true"></i>
+        <ol>
+          <li data-km="0"><button type="button"><span>The gate</span></button></li>
+          <li data-km="0.7"><button type="button"><span>The bridge</span></button></li>
+          <li data-km="1.0"><button type="button"><span>The black pond</span></button></li>
+          <li data-km="1.7"><button type="button"><span>The first light</span></button></li>
+          <li data-km="2.1"><button type="button"><span>The clearing</span></button></li>
+        </ol>
+      </nav>
+      <p class="km" aria-hidden="true"><b data-km-now>0.0</b> km</p>
+    </div>
+  </section>
+
+  <section class="way" id="way" aria-labelledby="way-title">
+    <header>
+      <h2 id="way-title">Thirty-five minutes on foot</h2>
+      <p>The path is as wide as the cart that carries your bags. It goes over a hill, across the stream and up through the old spruces, and ends 64&nbsp;meters higher than it starts.</p>
+    </header>
+    <div class="map" data-map>
+      <div class="sheet" data-sheet>
+        <img src="images/map.svg" alt="Hiking map: the path runs from the road over a stream, past a pond and up to a clearing with four cabins" width="1600" height="860" loading="lazy">
+        <svg viewBox="0 0 1600 860" role="img" aria-label="The route with its stations">
+          <path class="trod" d="M1432 742C1413.7 735 1353.3 721.7 1322 700C1290.7 678.3 1272.7 634.3 1244 612C1215.3 589.7 1180.3 567.3 1150 566C1119.7 564.7 1091.7 604 1062 604C1032.3 604 999 585.3 972 566C945 546.7 926.7 504 900 488C873.3 472 838.3 485 812 470C785.7 455 770.7 411 742 398C713.3 385 669.3 399.7 640 392C610.7 384.3 592.3 354 566 352C539.7 350 507.7 380 482 380C456.3 380 428 367.3 412 352C396 336.7 390.3 298.7 386 288"/>
+          <path class="red" data-path d="M1432 742C1413.7 735 1353.3 721.7 1322 700C1290.7 678.3 1272.7 634.3 1244 612C1215.3 589.7 1180.3 567.3 1150 566C1119.7 564.7 1091.7 604 1062 604C1032.3 604 999 585.3 972 566C945 546.7 926.7 504 900 488C873.3 472 838.3 485 812 470C785.7 455 770.7 411 742 398C713.3 385 669.3 399.7 640 392C610.7 384.3 592.3 354 566 352C539.7 350 507.7 380 482 380C456.3 380 428 367.3 412 352C396 336.7 390.3 298.7 386 288"/>
+          <g class="labels">
+            <text x="1462" y="714">Gate</text><text x="836" y="662" text-anchor="middle" class="water">Black pond</text><text x="1098" y="640">Bridge</text><text x="556" y="322">First light</text><text x="386" y="160" text-anchor="middle">Lysning 276</text>
+          </g>
+          <g class="scale" transform="translate(60 800)"><path d="M0 -10V0H300V-10M150 -7V0"/><text x="0" y="28">0</text><text x="300" y="28" text-anchor="end">500 m</text></g>
+          <g class="spot" data-spot><circle class="halo" r="26"/><circle r="15"/></g>
+        </svg>
+      </div>
+    </div>
+    <div class="profile">
+      <p class="now"><b data-far>1.0 km</b> <span data-high>218 m above the sea</span> <span data-there>The black pond. In July you can swim in it. It is warmer than it looks.</span></p>
+      <div class="hill" data-hill><svg viewBox="0 0 2100 100" preserveAspectRatio="none" aria-hidden="true"><path class="ground" data-ground-line/><path class="walked" data-walked-line/></svg><label class="hide" for="walk">Walk along the path</label><input type="range" id="walk" min="0" max="2100" step="10" value="1000" data-walk></div>
+    </div>
+    <div class="cart">
+      <img class="gate" src="images/cart.webp" alt="A wooden handcart with a backpack, bread and vegetables beside the gate where the path begins. A red ring is painted on the gatepost" width="1200" height="1500" loading="lazy">
+      <div>
+        <h3>Your bags get a cart</h3>
+        <p>It stands at the gate. Load it, pull it, leave it in front of your cabin. When you go, bring it back for the next ones.</p>
+        <p>If you cannot walk the path, tell us in the form. A forest track comes in from the other side, and we drive you.</p>
+      </div>
+      <figure>
+        <img src="images/ring.webp" alt="A red ring, open at the bottom, painted on the trunk of an old spruce beside the path" width="1000" height="1250" loading="lazy">
+        <figcaption>One of these about every fifty meters. If you have not seen one for a while, turn around.</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="cabins" id="cabins" aria-labelledby="cabins-title">
+    <div class="yard" data-yard>
+      <img src="images/evening.webp" alt="The clearing at dusk with four black cabins, their windows dark" width="2200" height="1238" loading="lazy">
+      <img class="glow" src="images/lit.webp" alt="" width="2200" height="1238" loading="lazy" data-glow>
+    </div>
+    <div class="pick">
+      <h2 id="cabins-title">Which window is yours?</h2>
+      <ul data-cabins>
+        <li class="is-on" data-x="58.4" data-y="36"><h3><button type="button" aria-expanded="true">Nord</button></h3><div><p>The one at the back, against the trees. First to have shade, last to have visitors.</p><p>2 people, 30 m², <b>kr&nbsp;1,950</b> a night</p></div></li>
+        <li data-x="71.2" data-y="43.6"><h3><button type="button" aria-expanded="false">Øst</button></h3><div><p>Morning sun on the bed. If you like to sleep long, take another one.</p><p>2 people, 30 m², <b>kr&nbsp;2,150</b> a night</p></div></li>
+        <li data-x="64.9" data-y="55.4"><h3><button type="button" aria-expanded="false">Sør</button></h3><div><p>Nearest to the path, with the longest table. Everybody ends up here.</p><p>4 people, 34 m², <b>kr&nbsp;2,900</b> a night</p></div></li>
+        <li data-x="50.4" data-y="45.2"><h3><button type="button" aria-expanded="false">Vest</button></h3><div><p>Two rooms and a loft. Children sleep in the loft, or do not sleep.</p><p>6 people, 34 m² and the loft, <b>kr&nbsp;3,700</b> a night</p></div></li>
+      </ul>
+      <a class="button" href="#stay" data-take>Book <span data-chosen>Nord</span></a>
+    </div>
+  </section>
+
+  <section class="inside" id="inside" aria-labelledby="inside-title">
+    <img src="images/inside.webp" alt="Inside a cabin at dusk: a wide bed, a small stove with a fire, an oil lamp on the table and the forest behind the glass gable" width="2200" height="1238" loading="lazy">
+    <div>
+      <h2 id="inside-title">The key hangs on a nail</h2>
+      <p class="lead">Nobody checks you in. Go inside, take off your boots, put another log on the fire.</p>
+      <div class="lists">
+        <h3>There is</h3>
+        <ul><li>a stove, and more wood than you need</li><li>a wide bed beside the glass</li><li>linen, towels, wool blankets</li><li>coffee, salt, oil and one good knife</li><li>warm water, if the stove is lit</li><li>a sauna among the trees, shared</li></ul>
+        <h3>There is not</h3>
+        <ul><li>a street lamp</li><li>a television</li><li>a password for anything</li><li>a reception</li></ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="year" id="year" data-year aria-labelledby="year-title">
+    <div class="weather" aria-hidden="true">
+      <img src="images/year-wet.webp" alt="" width="2000" height="1125" loading="lazy" data-when="4 11">
+      <img src="images/year-summer.webp" alt="" width="2000" height="1125" loading="lazy" data-when="5 7 8">
+      <img src="images/year-june.webp" alt="" width="2000" height="1125" loading="lazy" data-when="6">
+      <img src="images/year-autumn.webp" alt="" width="2000" height="1125" loading="lazy" data-when="9 10">
+      <img src="images/year-december.webp" alt="" width="2000" height="1125" loading="lazy" data-when="12">
+      <img src="images/year-winter.webp" alt="" width="2000" height="1125" loading="lazy" data-when="1 2 3" class="is-on">
+    </div>
+    <div class="almanac">
+      <h2 id="year-title" data-month>February</h2>
+      <p data-said>The snow is at its deepest and the sky at its clearest. This is the month for stars.</p>
+      <p class="light"><b data-light>8 h 45 min</b> of daylight</p>
+    </div>
+    <div class="months">
+      <label class="hide" for="month">Month</label>
+      <input type="range" id="month" min="1" max="12" step="1" value="2" data-pick-month>
+      <p aria-hidden="true" data-letters><span>Jan</span><span>Feb</span><span>Mar</span><span>Apr</span><span>May</span><span>Jun</span><span>Jul</span><span>Aug</span><span>Sep</span><span>Oct</span><span>Nov</span><span>Dec</span></p>
+    </div>
+  </section>
+
+  <section class="questions" id="questions" aria-labelledby="questions-title">
+    <h2 id="questions-title">Before you walk in</h2>
+    <div>
+      <details open><summary>What if something happens?</summary><p>A satellite phone hangs in every cabin. We live two kilometers away and we pick up at night.</p></details>
+      <details><summary>Can children walk it?</summary><p>Most of them run. It is 2.1 kilometers with one bridge and one steep part near the end. For the very small ones, there is the cart.</p></details>
+      <details><summary>What do we eat?</summary><p>What you carry in. On the first morning there is bread, butter and eggs on your step. The nearest shop is twenty minutes by car from the gate, so stop there on the way.</p></details>
+      <details><summary>May I bring my dog?</summary><p>To Sør and Vest, yes. Keep it on a lead in the forest until the end of August, because of the birds.</p></details>
+      <details><summary>Can we come by train?</summary><p>Yes. An hour from Oslo, then the bus. It stops at the gate if you tell the driver. Send us your train and we send you the bus.</p></details>
+    </div>
+  </section>
+
+  <section class="stay" id="stay" aria-labelledby="stay-title">
+    <h2 id="stay-title">Which nights?</h2>
+    <form data-enquiry="Booking" data-price="1950" data-people="2" action="#stay" method="post">
+      <fieldset data-cabin><legend>Cabin</legend>
+        <label><input type="radio" name="Cabin" value="Nord" data-price="1950" data-people="2" checked><span>Nord</span></label>
+        <label><input type="radio" name="Cabin" value="Øst" data-price="2150" data-people="2"><span>Øst</span></label>
+        <label><input type="radio" name="Cabin" value="Sør" data-price="2900" data-people="4"><span>Sør</span></label>
+        <label><input type="radio" name="Cabin" value="Vest" data-price="3700" data-people="6"><span>Vest</span></label>
+      </fieldset>
+      <p><label for="f-day">You arrive on</label><input id="f-day" name="arrival" type="date" data-day></p>
+      <p><label for="f-nights">Nights</label><select id="f-nights" name="nights" data-nights><option>2</option><option selected>3</option><option>4</option><option>5</option><option>6</option><option>7</option></select></p>
+      <p><label for="f-people">People</label><select id="f-people" name="people" data-people><option>1</option><option selected>2</option></select></p>
+      <p class="half"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></p>
+      <p class="half"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required></p>
+      <p class="full"><label for="f-text">Anything we should know (optional)</label><textarea id="f-text" name="message" rows="2"></textarea></p>
+      <p class="trap" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></p>
+      <div class="send">
+        <p data-bill aria-live="polite">Nord, 3 nights: <b>kr&nbsp;5,850</b></p>
+        <button class="button" type="submit">Ask for these nights</button>
+        <p>We answer within a day. You pay when we have said yes.</p>
+        <span class="answer" data-answer role="status"></span>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer class="foot">
+  <svg viewBox="0 0 40 40" aria-hidden="true"><path d="M14.4 34.6A15.5 15.5 0 1 1 25.6 34.6"/></svg>
+  <p class="sign">There is no sign at the road.<br>Look for the red ring.</p>
+  <div>
+    <ul>
+      <li><a data-contact="email"></a></li>
+      <li><a data-contact="phone"></a></li>
+      <li><a data-contact="instagram">Instagram</a></li>
+    </ul>
+    <p data-note>Lysning is a fictional place, made as a demonstration website.</p>
+  </div>
+</footer>
+
+<script src="js/settings.js"></script>
+<script src="film/film.js"></script>
+<script src="js/film.js"></script>
+<script src="js/form.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

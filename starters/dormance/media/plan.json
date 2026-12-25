@@ -1,0 +1,50 @@
+{
+  "site": "dormance",
+  "film": {
+    "frames": 300,
+    "minFrames": 96,
+    "quality": 66,
+    "minWidth": 1280,
+    "clips": 1,
+    "seconds": {
+      "min": 4,
+      "best": "8 to 15",
+      "max": 60
+    },
+    "desktop": {
+      "width": 1920,
+      "height": 1080
+    },
+    "phone": {
+      "width": 864,
+      "height": 1080,
+      "quality": 64,
+      "focus": [
+        [
+          0,
+          0.625
+        ],
+        [
+          1,
+          0.625
+        ]
+      ]
+    },
+    "background": null,
+    "chapters": [
+      0,
+      0.05,
+      0.45,
+      0.8,
+      1
+    ],
+    "chapterNames": [
+      "the bare branch",
+      "the buds still sleep",
+      "the first flowers",
+      "in full flower",
+      "the petals fall"
+    ],
+    "share": 1
+  }
+}

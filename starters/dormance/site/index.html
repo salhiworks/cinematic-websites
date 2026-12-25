@@ -1,0 +1,230 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Dormance: bare winter branches that flower in your room</title>
+<meta name="description" content="Cherry, forsythia and quince branches, cut while they sleep. Put one in water and it flowers in your room. Choose the day it should be ready.">
+<meta name="theme-color" content="#0C0A0C">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Dormance: it looks dead. Give it eighteen days.">
+<meta property="og:description" content="Bare winter branches that flower in your room, sent for the day you choose.">
+<meta property="og:image" content="https://example.com/film/share.jpg">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="film/poster-desktop.webp" media="(min-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="film/poster-phone.webp" media="(max-aspect-ratio: 4/5)">
+<link rel="stylesheet" href="css/site.css">
+<script>
+  document.documentElement.classList.add('js');
+  // Fetch the headline font early. Not when the page is opened as a file: browsers refuse that.
+  if (location.protocol !== 'file:') document.head.append(Object.assign(document.createElement('link'), { rel: 'preload', as: 'font', type: 'font/woff2', crossOrigin: '', href: 'fonts/kalnia-latin-wght-normal.woff2' }));
+</script>
+</head>
+<body>
+<a class="skip" href="#branches">Skip the film</a>
+
+<!-- The menu is the paper tag that hangs on every branch. Its words are the links below. -->
+<header class="head" data-top>
+  <a class="name" href="#start" aria-label="Dormance, back to the start">dormance</a>
+  <div class="tag" data-tag>
+    <button class="pull" type="button" aria-expanded="false" aria-controls="links" data-menu>Menu</button>
+    <nav id="links" aria-label="Main">
+      <a href="#branches">Three branches</a>
+      <a href="#days">Eighteen days</a>
+      <a href="#date">Your date</a>
+      <a href="#box">In the box</a>
+      <a href="#questions">Questions</a>
+      <a class="strong" href="#order">Order one</a>
+    </nav>
+  </div>
+</header>
+
+<main>
+  <!-- The film. data-cue="from to": where on the scroll a line stands. The light shows the last picture of the film early. -->
+  <section class="film" id="start" data-film data-ground="dark" aria-label="A bare cherry branch in a vase comes into flower as you scroll">
+    <div class="stage" data-stage>
+      <picture class="poster"><source media="(max-aspect-ratio: 4/5)" srcset="film/poster-phone.webp"><img src="film/poster-desktop.webp" alt="A long, bare cherry branch with closed buds in a smoked glass vase, in a dark room" width="1920" height="1080"></picture>
+      <canvas aria-hidden="true"></canvas>
+      <div class="lamp" data-lamp aria-hidden="true"></div>
+      <div class="cue one" data-cue="0 0.13" data-cue-tall="0 0.15">
+        <h1>It looks dead.</h1>
+        <p>It is asleep. Put it in water, and in eighteen days it flowers in your room.</p>
+      </div>
+      <div class="cue two" data-cue="0.2 0.36" data-cue-tall="0.2 0.42">
+        <h2>First,<br>nothing happens.</h2>
+        <p>For a week you will think we sold you firewood. Change the water.</p>
+      </div>
+      <div class="cue three" data-cue="0.56 0.71" data-cue-tall="0.54 0.74">
+        <h2>Then it starts.</h2>
+        <p>Usually while you are at work.</p>
+      </div>
+      <div class="cue four" data-cue="0.85 1" data-cue-tall="0.8 1">
+        <h2>Eighteen days.</h2>
+        <div class="go"><a class="round" href="#order" data-petals>Order a&nbsp;branch</a><p>One cherry branch, as long as your table is wide. €48.</p></div>
+      </div>
+      <p class="day" aria-hidden="true"><span>Day</span><b data-day>1</b></p>
+      <p class="hint" data-hint>Move the light</p>
+    </div>
+  </section>
+
+  <section class="branches" id="branches" data-ground="dark" aria-labelledby="branches-title">
+    <header>
+      <h2 id="branches-title">Three branches.<br>Each takes its time.</h2>
+      <p>All three have stood on this table since the same morning. Move the day and see which one is first.</p>
+    </header>
+    <p class="slide">
+      <label for="day-slide">Day <output for="day-slide" data-day-out>18</output></label>
+      <input type="range" id="day-slide" min="1" max="30" step="0.5" value="18" data-day-slide>
+    </p>
+    <div class="table" data-table>
+      <div class="long">
+        <div class="shelf" data-shelf>
+          <img src="images/three-bare.webp" alt="Three glass vases on a dark table with a bare forsythia, a bare cherry and a bare quince branch" width="2560" height="1097" loading="lazy">
+          <img class="wake a" src="images/three-flower.webp" alt="" width="2560" height="1097" loading="lazy">
+          <img class="wake b" src="images/three-flower.webp" alt="" width="2560" height="1097" loading="lazy">
+          <img class="wake c" src="images/three-flower.webp" alt="" width="2560" height="1097" loading="lazy">
+        </div>
+        <ul class="brief" aria-hidden="true"><li>Forsythia <b data-now>In flower</b></li><li>Cherry <b data-now>In flower</b></li><li>Quince <b data-now>Opening</b></li></ul>
+        <ul class="kinds">
+          <li>
+            <h3>Forsythia</h3>
+            <p class="now" data-now>In flower</p>
+            <p>Loud yellow, no patience. The one for a first try.</p>
+            <dl><div><dt>In flower after</dt><dd>9 days</dd></div><div><dt>Height</dt><dd>90 cm</dd></div><div><dt>Price</dt><dd>€36</dd></div></dl>
+            <a href="#order" data-want="Forsythia">Order forsythia</a>
+          </li>
+          <li>
+            <h3>Cherry</h3>
+            <p class="now" data-now>In flower</p>
+            <p>Pale pink, a little wild. Drops its petals on your table and is right to do so.</p>
+            <dl><div><dt>In flower after</dt><dd>18 days</dd></div><div><dt>Height</dt><dd>110 cm</dd></div><div><dt>Price</dt><dd>€48</dd></div></dl>
+            <a href="#order" data-want="Cherry">Order cherry</a>
+          </li>
+          <li>
+            <h3>Quince</h3>
+            <p class="now" data-now>In flower</p>
+            <p>Thorns first, then coral red on black wood. Worth the wait.</p>
+            <dl><div><dt>In flower after</dt><dd>24 days</dd></div><div><dt>Height</dt><dd>80 cm</dd></div><div><dt>Price</dt><dd>€54</dd></div></dl>
+            <a href="#order" data-want="Quince">Order quince</a>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="days" id="days" data-ground="dark" aria-labelledby="days-title">
+    <h2 id="days-title">Is this normal? Yes.</h2>
+    <ol>
+      <li><img src="images/day-1.webp" alt="Three tight brown buds at the tip of a twig" width="1040" height="1300" loading="lazy"><div><h3>Day 1</h3><p>Cut the stem again, at a slant. Then leave it alone.</p></div></li>
+      <li><img src="images/day-8.webp" alt="The same buds, thicker, with fresh green between the scales" width="1040" height="1300" loading="lazy"><div><h3>Day 8</h3><p>Some green between the scales. That was the whole week.</p></div></li>
+      <li><img src="images/day-13.webp" alt="Dark pink flower buds on short stalks rise from the open scales" width="1040" height="1300" loading="lazy"><div><h3>Day 13</h3><p>Pink, on stalks. Keep it away from the radiator now.</p></div></li>
+      <li><img src="images/day-16.webp" alt="One pale pink flower has just opened between closed buds" width="1040" height="1300" loading="lazy"><div><h3>Day 16</h3><p>The first one. The others have noticed.</p></div></li>
+      <li><img src="images/day-18.webp" alt="A round cluster of wide open cherry blossoms on the same twig" width="1040" height="1300" loading="lazy"><div><h3>Day 18</h3><p>All of them, for about eight days. Longer if the room is cool at night.</p></div></li>
+    </ol>
+  </section>
+
+  <section class="date" id="date" data-ground="light" aria-labelledby="date-title">
+    <figure><img src="images/room.webp" alt="The flowering cherry branch in its vase on a long oak table, in a plain room with a tall window" width="1400" height="1751" loading="lazy"></figure>
+    <div class="plan">
+      <h2 id="date-title">When should it flower?</h2>
+      <p class="lead">A birthday, a dinner, the day somebody comes home. Tell us the day and we count backwards.</p>
+      <div class="ask" data-plan>
+        <p><label for="d-kind">Branch</label>
+          <select id="d-kind" data-kind><option value="Forsythia">Forsythia</option><option value="Cherry" selected>Cherry</option><option value="Quince">Quince</option></select></p>
+        <p><label for="d-day">In flower on</label><input type="date" id="d-day" data-when></p>
+      </div>
+      <p class="sorry" data-sorry role="status"></p>
+      <ol class="way" data-way>
+        <li><b data-out="sent">20 days before</b><span>It goes into the post</span></li>
+        <li><b data-out="there">18 days before</b><span>It is with you, bare</span></li>
+        <li><b data-out="color">5 days before</b><span>The buds show color</span></li>
+        <li class="peak"><b data-out="open">Your day</b><span>In flower</span></li>
+        <li><b data-out="over">8 days later</b><span>Petals on the table</span></li>
+      </ol>
+      <p><a class="line" href="#order" data-take>Order for this day</a></p>
+    </div>
+  </section>
+
+  <section class="wood" data-ground="light" aria-labelledby="wood-title">
+    <img src="images/orchard.webp" alt="An old cherry orchard in frost and fog, with a heap of cut branches and a ladder under the first tree" width="2200" height="1238" loading="lazy">
+    <div>
+      <h2 id="wood-title">It was on the pile.</h2>
+      <p>Old orchards and hedges are thinned in winter, while everything sleeps. What comes down is chipped or burned. We go through the pile first and take what still has buds.</p>
+      <p>Nothing is cut for us.</p>
+    </div>
+  </section>
+
+  <section class="box" id="box" data-ground="dark" aria-labelledby="box-title">
+    <figure><img src="images/box.webp" alt="A bare cherry branch in a long open box, its stem in wet paper. The paper tag on it says: 2 Feb in water, 15 Feb color, 20 Feb open" width="2600" height="1250" loading="lazy"></figure>
+    <div class="words">
+      <h2 id="box-title">In the box</h2>
+      <ul>
+        <li>One branch, its stem in wet paper</li>
+        <li>A tag with your dates on it</li>
+        <li>The vase, if you want ours: smoked glass, 32 cm, €38</li>
+      </ul>
+      <h3>What you do</h3>
+      <ol>
+        <li>Cut two centimeters off the stem, at a slant. Kitchen scissors will not do it. Borrow secateurs from a neighbor with a garden.</li>
+        <li>Fill a heavy vase to a third with lukewarm water.</li>
+        <li>Find a bright, cool place without direct sun.</li>
+        <li>Give it new water every three days.</li>
+      </ol>
+    </div>
+  </section>
+
+  <section class="questions" id="questions" data-ground="light" aria-labelledby="questions-title">
+    <h2 id="questions-title">Before you ask</h2>
+    <div class="hang">
+      <details open><summary>What if it does not flower?</summary><p>Answer our email with a picture after four weeks. We send another branch or the money back, as you like.</p></details>
+      <details><summary>Why can I only order for spring?</summary><p>The branches need weeks of cold before they can wake up. The orchards are thinned from 10 January until the end of March. After that the trees do it themselves.</p></details>
+      <details><summary>How big is it really?</summary><p>Between 80 and 110 centimeters, and wider than you think. Clear the table. The vase should be heavy and at least 28 centimeters high.</p></details>
+      <details><summary>Can I plant it afterwards?</summary><p>No. It has no roots and spends everything it has on the flowers. When it is done, dry it and light the stove with it. It was firewood.</p></details>
+      <details><summary>Is it safe for my cat?</summary><p>Do not let animals or children chew on it. Leaves and buds of cherry and quince are not good for them. Put it where nobody reaches it.</p></details>
+    </div>
+  </section>
+
+  <section class="order" id="order" data-ground="dark" aria-labelledby="order-title">
+    <h2 id="order-title">Wake one up.</h2>
+    <form data-enquiry="Order" data-price="48" action="#order" method="post">
+      <fieldset class="kind" data-order-kind><legend>Which one</legend>
+        <label><input type="radio" name="Branch" value="Forsythia" data-price="36"><span><b>Forsythia</b> <i>€36</i></span></label>
+        <label><input type="radio" name="Branch" value="Cherry" data-price="48" checked><span><b>Cherry</b> <i>€48</i></span></label>
+        <label><input type="radio" name="Branch" value="Quince" data-price="54"><span><b>Quince</b> <i>€54</i></span></label>
+      </fieldset>
+      <p class="vase"><label for="f-vase">Vase</label><select id="f-vase" name="vase" data-vase><option value="0">I have one</option><option value="38">With your vase, €38</option></select></p>
+      <p><label for="f-date">In flower on</label><input id="f-date" name="date" type="date" data-order-date></p>
+      <p><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></p>
+      <p><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required></p>
+      <p class="wide"><label for="f-address">The address it goes to</label><textarea id="f-address" name="address" rows="2" autocomplete="street-address" required></textarea></p>
+      <p class="wide"><label for="f-text">Anything we should know (optional)</label><textarea id="f-text" name="message" rows="2"></textarea></p>
+      <p class="trap" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></p>
+      <div class="send">
+        <button class="round" type="submit" data-petals>Send my order</button>
+        <p><output class="sum" data-sum>€57</output><span data-parts>€48 for the branch, €9 for the delivery</span></p>
+        <p>You pay when we send it. Until then you can change the day.</p>
+        <span class="answer" data-answer role="status"></span>
+      </div>
+    </form>
+  </section>
+</main>
+
+<footer class="foot" data-ground="dark">
+  <p class="last" aria-hidden="true">dormance</p>
+  <div>
+    <ul>
+      <li><a data-contact="email"></a></li>
+      <li><a data-contact="phone"></a></li>
+      <li><a data-contact="instagram">Instagram</a></li>
+    </ul>
+    <p data-note>Dormance is a fictional brand, made as a demonstration website.</p>
+  </div>
+</footer>
+
+<script src="js/settings.js"></script>
+<script src="film/film.js"></script>
+<script src="js/film.js"></script>
+<script src="js/form.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>
