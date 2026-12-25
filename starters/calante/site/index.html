@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Calante: a lever espresso machine without a pump</title>
+<meta name="description" content="You pull the lever once, a spring does the rest. An espresso machine in steel, brass and walnut, without a pump, a screen or an app.">
+<meta name="theme-color" content="#14171b">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Calante: you pull once, the spring does the rest">
+<meta property="og:description" content="A lever espresso machine in steel, brass and walnut. No pump, no screen, no app.">
+<meta property="og:image" content="https://example.com/film/share.jpg">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="film/poster-desktop.webp" media="(min-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="film/poster-phone.webp" media="(max-aspect-ratio: 4/5)">
+<link rel="stylesheet" href="css/site.css">
+<script>
+  document.documentElement.classList.add('js');
+  // Fetch the headline font early. Not when the page is opened as a file: browsers refuse that.
+  if (location.protocol !== 'file:') document.head.append(Object.assign(document.createElement('link'), { rel: 'preload', as: 'font', type: 'font/woff2', crossOrigin: '', href: 'fonts/rosarivo-latin-400-normal.woff2' }));
+</script>
+</head>
+<body>
+<a class="skip" href="#after-film">Skip the film</a>
+
+<!-- The menu button is a small lever. It goes down when the menu opens and comes up slowly, like the real one. -->
+<header class="top" data-top>
+  <a class="name" href="#start" aria-label="Calante, back to the start">Calante</a>
+  <button class="lever" type="button" aria-expanded="false" aria-controls="links" data-menu>
+    <span>Menu</span>
+    <svg viewBox="0 0 60 60" aria-hidden="true"><path class="arm" d="M18 42V20" /><path class="grip" d="M18 19V6" /><rect x="9" y="38" width="18" height="17" rx="3" /></svg>
+  </button>
+</header>
+<nav class="sheet" id="links" aria-label="Main" data-sheet>
+  <a href="#pull">Pull it yourself</a>
+  <a href="#machine">The machine</a>
+  <a href="#without">What it does without</a>
+  <a href="#seven">Seven mornings</a>
+  <a href="#questions">Questions</a>
+  <a class="strong" href="#order">Order one</a>
+</nav>
+
+<main>
+  <!-- The film. data-cue="from to": where on the scroll a line stands. On wide windows the big name stands behind the machine: front-desktop.webp is the machine of the first picture, cut out. On phones the name stands in front of the counter, and that picture is not loaded. -->
+  <section class="film" id="start" data-film data-ground="dark" aria-label="The sun rises behind a lever espresso machine while the lever goes down, comes up again and coffee runs into a glass cup">
+    <div class="stage" data-stage>
+      <picture class="poster"><source media="(max-aspect-ratio: 4/5)" srcset="film/poster-phone.webp"><img src="film/poster-desktop.webp" alt="A lever espresso machine on a stone counter in front of a wide window, before sunrise" width="1920" height="1080"></picture>
+      <canvas aria-hidden="true"></canvas>
+      <div class="big"><h1>Calante</h1></div>
+      <!-- Only on wide windows. Phones do not show it and load the small icon in its place. -->
+      <picture class="front"><source media="(max-aspect-ratio: 4/5)" srcset="images/icon.svg"><img src="images/front-desktop.webp" alt="" width="1920" height="1080"></picture>
+      <div class="cue one" data-cue="0 0.1" data-cue-tall="0 0.13">
+        <p>A lever espresso machine. <br>You pull once, the spring does the rest.</p>
+      </div>
+      <div class="cue two" data-cue="0.25 0.41" data-cue-tall="0.21 0.42">
+        <h2>Down.</h2>
+        <p>You are not pressing coffee yet. You are loading a spring.</p>
+      </div>
+      <div class="cue three" data-cue="0.52 0.68" data-cue-tall="0.5 0.7">
+        <h2>Let go.</h2>
+        <p>Nine bar at first. Then less with every second.</p>
+      </div>
+      <div class="cue four" data-cue="0.85 1" data-cue-tall="0.8 1">
+        <h2>It ends <br>softly.</h2>
+        <p>Only four bar for the last drops. That is why they are not bitter.</p>
+        <p class="go"><a class="button" href="#order">Order one</a> <span>from €2,350</span></p>
+      </div>
+      <!-- The sign for "getting quieter" in music. It fills from left to right while the pressure falls. -->
+      <div class="fall" aria-hidden="true"><svg viewBox="0 0 1000 40" preserveAspectRatio="none"><path class="all" d="M0 0 1000 20 0 40" /><path class="done" d="M0 0 1000 20 0 40Z" /></svg><p><b data-bar>0</b> bar</p></div>
+    </div>
+  </section>
+  <div id="after-film"></div>
+
+  <!-- The lever for the visitor. The pictures come from the film, see UP, DOWN and WAY in js/site.js. -->
+  <section class="pull" id="pull" data-ground="light" aria-labelledby="pull-title">
+    <div class="shot" data-shot data-ground="dark">
+      <img src="film/poster-phone.webp" alt="The machine from the front, its lever pointing up" width="864" height="1080" loading="lazy">
+      <canvas width="864" height="1080" aria-hidden="true"></canvas>
+      <i class="ring" data-ring aria-hidden="true"></i>
+    </div>
+    <div class="side">
+      <h2 id="pull-title">Now you.</h2>
+      <p class="lead" data-say role="status">Take the lever and pull it down, all the way. Then let go.</p>
+      <p><button class="button" type="button" data-pull>Pull the lever</button></p>
+      <figure class="curve">
+        <svg viewBox="0 0 640 300" role="img" aria-label="Pressure during one coffee. With a pump it stays at nine bar for thirty seconds. With the spring it falls from nine to four.">
+          <path class="axis" d="M40 20V260H620" />
+          <path class="pump" d="M40 60H620" />
+          <path class="spring" d="M40 260C46 120 54 60 78 60C250 66 430 128 620 172" pathLength="1" data-curve />
+          <circle class="dot" r="7" cx="40" cy="260" data-dot />
+          <g><text x="30" y="65" text-anchor="end">9</text><text x="30" y="177" text-anchor="end">4</text><text x="30" y="264" text-anchor="end">0</text><text x="620" y="286" text-anchor="end">30 seconds</text><text x="620" y="46" text-anchor="end">a pump: nine bar to the end</text><text x="620" y="204" text-anchor="end">the spring</text></g>
+        </svg>
+        <figcaption>Pressure in bar, for 18 grams of coffee and 36 grams in the cup</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <section class="machine" id="machine" data-ground="light" aria-labelledby="machine-title">
+    <div class="wall" data-wall>
+      <div class="views">
+        <img class="is-on" data-finish-picture="Steel" src="images/side-steel.webp" alt="The machine from the side, in polished steel with a brass block and walnut handles" width="2400" height="1340" loading="lazy">
+        <img data-finish-picture="Black" src="images/side-black.webp" alt="The same machine in matt black" width="2400" height="1340" loading="lazy">
+        <img data-finish-picture="Copper" src="images/side-copper.webp" alt="The same machine in brushed copper" width="2400" height="1340" loading="lazy">
+      </div>
+      <h2 id="machine-title">Five parts <br>you can name.</h2>
+      <ul class="parts">
+        <li class="l1"><h3>The lever</h3><p>Steel, 19 centimeters, with a turned walnut grip. One hand is enough.</p></li>
+        <li class="l2"><h3>The block</h3><p>One piece of brass, 3.1 kilograms. It carries the lever and holds the spring.</p></li>
+        <li class="l3"><h3>The boiler</h3><p>Nine tenths of a liter, standing upright. Hot after eleven minutes.</p></li>
+        <li class="l4"><h3>The portafilter</h3><p>58 millimeters. Every basket and tamper on the market fits.</p></li>
+        <li class="l5"><h3>The base</h3><p>Heavy enough to stay where it is when you pull.</p></li>
+      </ul>
+      <fieldset class="finish" data-finish><legend class="trap">Finish</legend>
+        <label><input type="radio" name="finish" value="Steel" checked><span>Steel</span></label>
+        <label><input type="radio" name="finish" value="Black"><span>Black</span></label>
+        <label><input type="radio" name="finish" value="Copper"><span>Copper</span></label>
+      </fieldset>
+    </div>
+  </section>
+
+  <section class="without" id="without" data-ground="dark" aria-labelledby="without-title">
+    <figure><img src="images/hand.webp" alt="A hand on the walnut grip of the lever, in front of a window with the low sun" width="1400" height="1750" loading="lazy"></figure>
+    <div>
+      <h2 id="without-title">What it does without</h2>
+      <dl>
+        <div><dt>A pump</dt><dd>The noise you know from other machines is the pump. Here you hear water, and the birds if you have some.</dd></div>
+        <div><dt>A screen</dt><dd>One lamp. It is on while the boiler heats and goes out when you can start.</dd></div>
+        <div><dt>An app</dt><dd>You are already standing in front of it.</dd></div>
+        <div><dt>A program</dt><dd>You are the program. That takes about a week, see below.</dd></div>
+      </dl>
+    </div>
+  </section>
+
+  <section class="seven" id="seven" data-ground="light" aria-labelledby="seven-title">
+    <div class="intro">
+      <h2 id="seven-title">Seven mornings</h2>
+      <p>Nobody can do it on the first day. These are the seven cups of one first week, in the right order.</p>
+    </div>
+    <div class="row" tabindex="0" role="group" aria-label="Seven cups, one for each morning">
+      <div class="strip">
+        <img src="images/seven.webp" alt="Seven glass cups of espresso from above. The first is pale and watery, the last has a dense brown crema" width="2600" height="1114" loading="lazy">
+        <ol>
+          <li><b>Monday</b> Ground far too coarse. It ran through like tea.</li>
+          <li><b>Tuesday</b> Finer. Better, and still thin.</li>
+          <li><b>Wednesday</b> Much too fine. Three drops a minute.</li>
+          <li><b>Thursday</b> Tamped at a slant. You see it in the middle.</li>
+          <li><b>Friday</b> Nothing wrong. Nothing special.</li>
+          <li><b>Saturday</b> More time. More coffee.</li>
+          <li><b>Sunday</b> There it is.</li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="questions" id="questions" data-ground="light" aria-labelledby="questions-title">
+    <h2 id="questions-title">Asked before every order</h2>
+    <div>
+      <details open><summary>Is it hard to pull?</summary><p>About as hard as lifting a packed suitcase, for one second. The machine must stand on something that does not slide. Both hands are allowed.</p></details>
+      <details><summary>Can it make cappuccino?</summary><p>No. It has no steam pipe and makes espresso, nothing else. Warm the milk in a small pot and use a whisk. It is good.</p></details>
+      <details><summary>Can I hurt myself?</summary><p>If you let go of the lever without coffee in the portafilter, it jumps up fast. So: coffee in, face away, then pull. We say it again on the first page of the manual.</p></details>
+      <details><summary>What wears out?</summary><p>One rubber ring, after two or three years. It costs €9 and you change it with a spoon handle in ten minutes. All parts can be bought one by one.</p></details>
+      <details><summary>How big is it?</summary><p>27 centimeters wide, 34 deep, 38 high. With the lever up it needs 49 centimeters. Measure under your cupboards first. 14 kilograms.</p></details>
+    </div>
+  </section>
+
+  <section class="order" id="order" data-ground="light" aria-labelledby="order-title">
+    <div class="ask">
+      <h2 id="order-title">Order one</h2>
+      <p>We build it after you order. That takes six weeks. You pay when it is packed.</p>
+      <p class="sum"><output data-sum>€2,350</output> <span data-parts>in steel, delivery included</span></p>
+      <ul><li><a data-contact="email"></a></li><li><a data-contact="phone"></a></li></ul>
+    </div>
+    <form data-enquiry="Order" action="#order" method="post">
+      <fieldset class="kind" data-order-finish><legend>Finish</legend>
+        <label><input type="radio" name="Finish" value="Steel" data-price="2350" checked><span>Steel <i>€2,350</i></span></label>
+        <label><input type="radio" name="Finish" value="Black" data-price="2450"><span>Black <i>€2,450</i></span></label>
+        <label><input type="radio" name="Finish" value="Copper" data-price="2690"><span>Copper <i>€2,690</i></span></label>
+      </fieldset>
+      <p><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></p>
+      <p><label for="f-email">Your email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required></p>
+      <p class="wide"><label for="f-city">Your city and country</label><input id="f-city" name="city" autocomplete="address-level2" required></p>
+      <p class="wide"><label for="f-text">What do you make coffee with today? (optional)</label><textarea id="f-text" name="message" rows="2"></textarea></p>
+      <p class="trap" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></p>
+      <p class="wide"><button class="button" type="submit">Send my order</button> <span class="answer" data-answer role="status"></span></p>
+    </form>
+  </section>
+</main>
+
+<!-- The name gets quieter from letter to letter. That is what the word means. -->
+<footer class="foot" data-ground="dark">
+  <p class="quiet" aria-hidden="true"><span>C</span><span>a</span><span>l</span><span>a</span><span>n</span><span>t</span><span>e</span></p>
+  <p class="means"><i>calante</i>, in music: falling away, quieter and slower to the end.</p>
+  <div>
+    <ul><li><a data-contact="instagram">Instagram</a></li><li><a data-contact="youtube">YouTube</a></li></ul>
+    <p data-note>Calante is a fictional brand, made as a demonstration website.</p>
+  </div>
+</footer>
+
+<script src="js/settings.js"></script>
+<script src="film/film.js"></script>
+<script src="js/film.js"></script>
+<script src="js/form.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

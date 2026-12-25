@@ -1,0 +1,58 @@
+{
+  "site": "epact",
+  "film": {
+    "frames": 320,
+    "minFrames": 96,
+    "quality": 67,
+    "minWidth": 1280,
+    "clips": 1,
+    "seconds": {
+      "min": 4,
+      "best": "8 to 15",
+      "max": 60
+    },
+    "desktop": {
+      "width": 1920,
+      "height": 1080
+    },
+    "phone": {
+      "width": 864,
+      "height": 1080,
+      "quality": 63,
+      "focus": [
+        [
+          0,
+          0.55
+        ],
+        [
+          0.4,
+          0.58
+        ],
+        [
+          0.6,
+          0.62
+        ],
+        [
+          1,
+          0.67
+        ]
+      ]
+    },
+    "background": null,
+    "chapters": [
+      0,
+      0.17,
+      0.42,
+      0.62,
+      1
+    ],
+    "chapterNames": [
+      "the moon disc and the whole bench",
+      "the wheels",
+      "the movement, very close",
+      "the empty case and the hands",
+      "the finished watch"
+    ],
+    "share": 1
+  }
+}

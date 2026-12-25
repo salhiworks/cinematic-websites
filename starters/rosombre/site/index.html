@@ -1,0 +1,178 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Rosombre: a rose perfume for the second half of the night</title>
+<meta name="description" content="A dark rose with smoke and leather, in a glass bottle closed by a black thorn. Try 2 ml for €6 before you buy the bottle.">
+<meta name="theme-color" content="#050203">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Rosombre: a rose after dark">
+<meta property="og:description" content="Eau de parfum with 140 roses in every bottle, and a black thorn that closes it.">
+<meta property="og:image" content="https://example.com/film/share.jpg">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="film/poster-desktop.webp" media="(min-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="film/poster-phone.webp" media="(max-aspect-ratio: 4/5)">
+<link rel="stylesheet" href="css/site.css">
+<script>
+  document.documentElement.classList.add('js');
+  // Fetch the headline font early. Not when the page is opened as a file: browsers refuse that.
+  if (location.protocol !== 'file:') document.head.append(Object.assign(document.createElement('link'), { rel: 'preload', as: 'font', type: 'font/woff2', crossOrigin: '', href: 'fonts/grenze-gotisch-latin-wght-normal.woff2' }));
+</script>
+</head>
+<body>
+<a class="skip" href="#after-film">Skip the film</a>
+
+<header class="top" data-top>
+  <a class="brand" href="#start" aria-label="Rosombre, back to the start">Rosombre</a>
+  <button class="open" type="button" aria-expanded="false" aria-controls="links" data-menu><span>Menu</span><svg viewBox="0 0 18 34" aria-hidden="true"><path d="M15 0C11.5 7 11 15 12 21C12.7 26 15 30 18 34H0C3.5 30.5 5.6 26 7 20C8.8 12 11 5 15 0Z"/></svg></button>
+</header>
+<!-- The menu is a thorn that grows from the bottom of the window. Its shape is in css/site.css. -->
+<nav class="thorn" id="links" aria-label="Main" data-links>
+  <ul>
+    <li><a href="#night">The night</a></li>
+    <li><a href="#roses">The roses</a></li>
+    <li><a href="#bottle">The thorn</a></li>
+    <li><a href="#sample">A sample</a></li>
+    <li><a href="#questions">Questions</a></li>
+    <li><a href="#order">Order</a></li>
+  </ul>
+</nav>
+
+<main>
+  <!-- The film. data-cue="from to": where on the scroll a line stands.
+       The name stands inside the film: behind the bottle, and behind the petals that js/site.js lifts out of every picture. -->
+  <section class="film" id="start" data-film data-ground="dark" aria-label="A storm of rose petals flies into an empty bottle and becomes a red perfume. A black glass thorn closes it">
+    <div class="stage" data-stage>
+      <picture class="poster"><source media="(max-aspect-ratio: 4/5)" srcset="film/poster-phone.webp"><img src="film/poster-desktop.webp" alt="An empty square bottle on black water, with dark red rose petals flying all around it" width="1920" height="1080"></picture>
+      <canvas aria-hidden="true"></canvas>
+      <div class="inside">
+        <h1 class="giant" data-giant aria-label="Rosombre"><i>R</i><i>o</i><i>s</i><i>o</i><i>m</i><i>b</i><i>r</i><i>e</i></h1>
+        <img class="front neck" src="images/neck.webp" alt="" width="200" height="280">
+        <img class="front cap" src="images/thorn-front.webp" alt="" width="200" height="280">
+      </div>
+      <canvas class="petals" data-petals aria-hidden="true"></canvas>
+      <div class="cue one" data-cue="0 0.1" data-cue-tall="0 0.17">
+        <h2>A rose after dark.</h2>
+        <p>Eau de parfum, 50 ml</p>
+      </div>
+      <div class="cue two" data-cue="0.36 0.52" data-cue-tall="0.24 0.52">
+        <h2>The red is not dye.<br>It is&nbsp;roses.</h2>
+      </div>
+      <div class="cue three" data-cue="0.62 0.76" data-cue-tall="0.6 0.8">
+        <h2>A thorn keeps it&nbsp;closed.</h2>
+      </div>
+      <div class="cue four" data-cue="0.92 1">
+        <h2>For the second half of the&nbsp;night.</h2>
+        <p class="go"><a class="button" href="#order" data-choose="Sample">Try 2 ml for €6</a> <a href="#order" data-choose="Bottle">The bottle, €165</a></p>
+      </div>
+    </div>
+  </section>
+  <div id="after-film"></div>
+
+  <!-- Ten hours in one long scroll. Every hour has a picture and a line; js/site.js runs the clock between them. -->
+  <section class="night" id="night" data-night data-ground="dark" aria-labelledby="night-title">
+    <div class="still">
+      <h2 id="night-title">What it smells of, and&nbsp;when</h2>
+      <p class="clock" aria-hidden="true"><span data-clock>9:00</span> <small data-half>pm</small></p>
+      <article data-hour="1260">
+        <img src="images/evening.webp" alt="Half a blood orange, its peel and a heap of pink pepper on black water" width="2400" height="1350">
+        <div><h3>9:00 pm</h3><p>Blood orange and pink pepper. Loud, and gone before your coat is off.</p></div>
+      </article>
+      <article data-hour="1320">
+        <img src="images/rose.webp" alt="A dark red garden rose, wide open, on black water" width="2400" height="1350" loading="lazy">
+        <div><h3>10:00 pm</h3><p>The rose. Dark, close to jam. It stays through dinner.</p></div>
+      </article>
+      <article data-hour="1500">
+        <img src="images/smoke.webp" alt="Glowing birch wood and a roll of black leather, with thin smoke rising" width="2400" height="1350" loading="lazy">
+        <div><h3>1:00 am</h3><p>Smoke, birch and old leather. The rose takes one step back.</p></div>
+      </article>
+      <article data-hour="1860">
+        <img src="images/linen.webp" alt="A dry rose petal and a piece of frankincense on pale linen in the first light" width="2400" height="1350" loading="lazy">
+        <div><h3>7:00 am</h3><p>Frankincense on the pillow. This is the part people ask you about.</p></div>
+      </article>
+    </div>
+  </section>
+
+  <!-- 140 petals that fall, lie in a heap, and fly up when a hand or a pointer goes through them. -->
+  <section class="roses" id="roses" data-roses data-ground="light" aria-labelledby="roses-title">
+    <canvas data-heap aria-hidden="true"></canvas>
+    <div>
+      <h2 id="roses-title"><span data-count>140</span> roses in a <span data-vessel>bottle</span></h2>
+      <p>One petal here is one rose. Go through them with your hand.</p>
+      <p class="pick" role="group" aria-label="How much perfume"><button type="button" data-heap-of="140" aria-pressed="true">50 ml</button> <button type="button" data-heap-of="6" data-in="sample" aria-pressed="false">2 ml</button></p>
+    </div>
+  </section>
+
+  <section class="field" data-ground="dark" aria-labelledby="field-title">
+    <img src="images/field.webp" alt="Two people with headlamps pick pink roses before sunrise. In front of them stand a full basket and a lantern" width="2400" height="1350" loading="lazy">
+    <div>
+      <h2 id="field-title">Picked before the&nbsp;sun</h2>
+      <p>In May, from three in the morning until the sun comes over the hill. From then on it takes the scent for itself.</p>
+    </div>
+  </section>
+
+  <section class="bottle" id="bottle" data-ground="dark" aria-labelledby="bottle-title">
+    <img src="images/thorn.webp" alt="The stopper from close by: a curved thorn of black glass on the shoulder of the bottle" width="1500" height="1875" loading="lazy">
+    <div>
+      <h2 id="bottle-title">One drop, from the tip of a&nbsp;thorn</h2>
+      <p>There is no spray. The stopper reaches down into the perfume and carries out one drop, and one drop is enough.</p>
+      <p>The bottle is made to stay. When it is empty, pour in a refill of 50 ml for €98.</p>
+    </div>
+  </section>
+
+  <section class="sample" id="sample" data-ground="dark" aria-labelledby="sample-title">
+    <img src="images/vial.webp" alt="A small vial of red perfume with a plain black cap on a pale card, beside three paper strips and a rose petal on red velvet" width="1500" height="1875" loading="lazy">
+    <div>
+      <h2 id="sample-title">A website cannot smell</h2>
+      <p>So begin with 2 ml. That is ten evenings, on your own skin. It costs €6, and we take the €6 off if you want the bottle afterwards.</p>
+      <p class="go"><a class="button" href="#order" data-choose="Sample">Send me a sample</a></p>
+    </div>
+  </section>
+
+  <section class="questions" id="questions" data-ground="light" aria-labelledby="questions-title">
+    <h2 id="questions-title">People ask</h2>
+    <dl>
+      <div><dt>Is it for women or for men?</dt><dd>It is for evenings.</dd></div>
+      <div><dt>How long does it stay?</dt><dd>On skin about ten hours. On a wool scarf until you wash it.</dd></div>
+      <div><dt>What is in it?</dt><dd>Alcohol, water, rose absolute, birch tar, frankincense, blood orange, pink pepper. The full list with every allergen is on the box, and we send it to you first if you ask.</dd></div>
+      <div><dt>Is it tested on animals?</dt><dd>No. We tested it on ourselves, for two years.</dd></div>
+      <div><dt>Can I send it back?</dt><dd>A closed bottle, within thirty days. Once it is open, no. That is why there are samples.</dd></div>
+    </dl>
+  </section>
+
+  <section class="order" id="order" data-ground="dark" aria-labelledby="order-title">
+    <h2 id="order-title">What may we send&nbsp;you?</h2>
+    <form data-enquiry="Order" action="#order" method="post">
+      <fieldset>
+        <legend class="hush">What you order</legend>
+        <label><input type="radio" name="order" value="Sample" checked><span>Sample</span><small>2 ml, €6</small></label>
+        <label><input type="radio" name="order" value="Bottle"><span>Bottle</span><small>50 ml, €165</small></label>
+        <label><input type="radio" name="order" value="Refill"><span>Refill</span><small>50 ml, €98</small></label>
+      </fieldset>
+      <p><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></p>
+      <p><label for="f-email">Your email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required></p>
+      <p class="wide"><label for="f-where">Your address</label><textarea id="f-where" name="address" rows="2" autocomplete="street-address" required></textarea></p>
+      <p class="trap" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></p>
+      <p class="wide send"><button class="button" type="submit">Order</button> <span class="answer" data-answer role="status">You pay after we have told you the postage.</span></p>
+    </form>
+    <ul><li><a data-contact="email"></a></li><li><a data-contact="phone"></a></li></ul>
+  </section>
+</main>
+
+<footer class="foot" data-ground="dark">
+  <p class="last" aria-hidden="true">Rosombre<i></i><i></i><i></i></p>
+  <div>
+    <ul><li><a data-contact="instagram">Instagram</a></li><li><a data-contact="youtube">YouTube</a></li></ul>
+    <p data-note>Rosombre is a fictional brand, made as a demonstration website.</p>
+  </div>
+</footer>
+
+<script src="js/settings.js"></script>
+<script src="film/film.js"></script>
+<script src="js/film.js"></script>
+<script src="js/heap.js"></script>
+<script src="js/form.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

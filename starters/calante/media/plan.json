@@ -1,0 +1,50 @@
+{
+  "site": "calante",
+  "film": {
+    "frames": 300,
+    "minFrames": 96,
+    "quality": 72,
+    "minWidth": 1280,
+    "clips": 1,
+    "seconds": {
+      "min": 4,
+      "best": "8 to 15",
+      "max": 60
+    },
+    "desktop": {
+      "width": 1920,
+      "height": 1080
+    },
+    "phone": {
+      "width": 864,
+      "height": 1080,
+      "quality": 68,
+      "focus": [
+        [
+          0,
+          0.62
+        ],
+        [
+          1,
+          0.63
+        ]
+      ]
+    },
+    "background": null,
+    "chapters": [
+      0,
+      0.2,
+      0.42,
+      0.66,
+      1
+    ],
+    "chapterNames": [
+      "before sunrise",
+      "the lever goes down",
+      "the lever is down, the first drops",
+      "the lever comes up by itself",
+      "the cup is full"
+    ],
+    "share": 0.62
+  }
+}

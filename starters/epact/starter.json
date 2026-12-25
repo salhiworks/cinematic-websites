@@ -1,0 +1,8 @@
+{
+  "id": "epact",
+  "name": "EPACT",
+  "brand": "Epact",
+  "version": "1.0.0",
+  "port": 4812,
+  "source": "https://profitstudio.app"
+}

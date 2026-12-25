@@ -1,0 +1,50 @@
+{
+  "site": "rosombre",
+  "film": {
+    "frames": 320,
+    "minFrames": 96,
+    "quality": 82,
+    "minWidth": 1280,
+    "clips": 1,
+    "seconds": {
+      "min": 4,
+      "best": "8 to 15",
+      "max": 60
+    },
+    "desktop": {
+      "width": 1920,
+      "height": 1080
+    },
+    "phone": {
+      "width": 864,
+      "height": 1080,
+      "quality": 78,
+      "focus": [
+        [
+          0,
+          0.5
+        ],
+        [
+          1,
+          0.5
+        ]
+      ]
+    },
+    "background": null,
+    "chapters": [
+      0,
+      0.22,
+      0.45,
+      0.68,
+      1
+    ],
+    "chapterNames": [
+      "the empty bottle in the storm",
+      "the first drops",
+      "the last petals",
+      "the thorn closes the bottle",
+      "stillness"
+    ],
+    "share": 1
+  }
+}

@@ -1,0 +1,9 @@
+.DS_Store
+Thumbs.db
+node_modules/
+tools/node/
+media-input/*
+!media-input/PUT YOUR VIDEO HERE.txt
+.work/
+backups/
+website.zip

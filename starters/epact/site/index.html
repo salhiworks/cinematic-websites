@@ -1,0 +1,188 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Epact: a moon phase watch that is right for 122 years</title>
+<meta name="description" content="A hand-wound watch with a gold moon behind blue enamel. Its moon wheel has 135 teeth and is wrong by one day after 122 years.">
+<meta name="theme-color" content="#070b13">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Epact: the moon, right for 122 years">
+<meta property="og:description" content="A hand-wound moon phase watch. Choose a night and see how it would have shown the moon.">
+<meta property="og:image" content="https://example.com/film/share.jpg">
+<link rel="icon" href="images/icon.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="film/poster-desktop.webp" media="(min-aspect-ratio: 4/5)">
+<link rel="preload" as="image" href="film/poster-phone.webp" media="(max-aspect-ratio: 4/5)">
+<link rel="stylesheet" href="css/site.css">
+<script>
+  document.documentElement.classList.add('js');
+  // Fetch the headline font early. Not when the page is opened as a file: browsers refuse that.
+  if (location.protocol !== 'file:') document.head.append(Object.assign(document.createElement('link'), { rel: 'preload', as: 'font', type: 'font/woff2', crossOrigin: '', href: 'fonts/im-fell-double-pica-latin-400-normal.woff2' }));
+</script>
+</head>
+<body>
+<a class="skip" href="#after-film">Skip the film</a>
+
+<!-- The menu button is tonight's moon, as it really stands in the sky. js/moon.js works it out. -->
+<header class="top" data-top>
+  <a class="name" href="#start" aria-label="Epact, back to the start">Epact</a>
+  <button class="tonight" type="button" aria-expanded="false" aria-controls="links" data-menu><span>Menu</span><i data-tonight></i></button>
+</header>
+<nav class="sky" id="links" aria-label="Main" data-sky>
+  <ul>
+    <li><a href="#night">Pick a night</a></li>
+    <li><a href="#wheel">The wheel</a></li>
+    <li><a href="#almanac">The next full moons</a></li>
+    <li><a href="#back">The back</a></li>
+    <li><a href="#questions">Questions</a></li>
+    <li><a href="#order">Order</a></li>
+  </ul>
+  <p data-tonight-words></p>
+</nav>
+
+<main>
+  <!-- The film. data-cue="from to": where on the scroll a line stands. The fifteen small moons grow with it. -->
+  <section class="film" id="start" data-film data-ground="dark" aria-label="A slow ride along a workbench at night: a moon disc, four brass wheels, the movement, the empty case and at the end the finished watch">
+    <div class="stage" data-stage>
+      <picture class="poster"><source media="(max-aspect-ratio: 4/5)" srcset="film/poster-phone.webp"><img src="film/poster-desktop.webp" alt="A dark workshop at night. On a long slate bench lie a blue disc with two gold moons, brass wheels and, far behind, a finished watch" width="1920" height="1080"></picture>
+      <canvas aria-hidden="true"></canvas>
+      <div class="cue one" data-cue="0 0.13">
+        <h1>The moon takes <span class="whole">twenty-nine</span> and a half days.</h1>
+        <p>Epact is a watch that takes exactly as long.</p>
+      </div>
+      <div class="cue two" data-cue="0.21 0.36">
+        <h2>Four wheels turn seconds into&nbsp;months.</h2>
+      </div>
+      <div class="cue three" data-cue="0.42 0.53" data-cue-tall="0.4 0.54">
+        <h2>Six beats a second.</h2>
+        <p>Put it on the table at night and you hear them.</p>
+      </div>
+      <div class="cue shut" data-cue="0.61 0.75" data-cue-tall="0.58 0.8">
+        <h2>Glass above, glass&nbsp;below.</h2>
+        <p>You can watch it work from both sides.</p>
+      </div>
+      <div class="cue four" data-cue="0.85 1">
+        <h2>At full moon we wind&nbsp;it.</h2>
+        <p>Its own moon is already set. 38 millimeters, wound by hand, €6,400</p>
+        <p class="go"><a class="button" href="#order">Order an Epact</a></p>
+      </div>
+      <ol class="moons" data-moons aria-hidden="true"></ol>
+    </div>
+  </section>
+  <div id="after-film"></div>
+
+  <!-- Any night between 1900 and 2100: the real moon, and the watch as it would have shown it. -->
+  <section class="night" id="night" data-ground="dark" aria-labelledby="night-title">
+    <div class="ask">
+      <h2 id="night-title">Pick a night</h2>
+      <p class="dates"><label class="hush" for="n-date">The night</label><input id="n-date" type="date" min="1900-01-01" max="2100-12-31" value="1969-07-20" data-date>
+        <button type="button" data-pick="">Tonight</button> <button type="button" data-pick="1969-07-20">The first moon landing</button> <button type="button" data-pick="1999-12-31">New Year’s Eve 1999</button></p>
+      <div class="then">
+        <div class="moon" data-moon></div>
+        <p data-sentence role="status">On the night of July 20, 1969, the moon was six days old. A third of it was lit.</p>
+      </div>
+    </div>
+    <figure class="watch">
+      <img src="images/front.webp" alt="The watch from the front: blue enamel, silver hands, and a wide window with gold stars" width="2000" height="2000" loading="lazy">
+      <svg viewBox="0 0 1200 750" aria-hidden="true"><defs><clipPath id="window"><path d="M100 122A775 775 0 0 0 1100 122Q1138 100 1138 180A539 539 0 0 1 62 180Q62 100 100 122Z"/></clipPath></defs>
+        <g clip-path="url(#window)"><g data-disc><image href="images/gold-moon.webp" x="426" y="328" width="346" height="346"/></g></g></svg>
+    </figure>
+  </section>
+
+  <section class="wheel" id="wheel" data-ground="light" aria-labelledby="wheel-title">
+    <div class="say">
+      <h2 id="wheel-title">Why it stays right</h2>
+      <p>Most moon watches count with a wheel of 59 teeth. That is simple, and wrong by one day after two years and eight months.</p>
+      <p>Ours has 135. It is wrong by one day after 122 years. Somebody else will have to correct it.</p>
+    </div>
+    <figure><div class="gear" data-gear="59"></div><figcaption><span>59 teeth</span> <b data-off="59">3.8 days ahead</b></figcaption></figure>
+    <figure><div class="gear" data-gear="135"></div><figcaption><span>135 teeth</span> <b data-off="135">2 hours behind</b></figcaption></figure>
+    <p class="years"><label for="w-years">After <output data-years>10</output> <span data-year-word>years</span>, on a night when the moon is full</label><input id="w-years" type="range" min="0" max="122" value="10" data-slide></p>
+  </section>
+
+  <section class="sea" data-ground="dark" aria-labelledby="sea-title">
+    <img src="images/sea.webp" alt="The watch on a wrist resting on a wooden rail by the sea. The full moon in the sky and the one on the dial look the same" width="2400" height="1340" loading="lazy">
+    <div>
+      <h2 id="sea-title">Look up, then look down.</h2>
+      <p>Twenty-five turns of the crown keep it going for three days.</p>
+    </div>
+  </section>
+
+  <section class="almanac" id="almanac" data-ground="light" aria-labelledby="almanac-title">
+    <div>
+      <h2 id="almanac-title">The next thirteen full moons</h2>
+      <p>In your own time. The names are old ones from North America, where the full moon of each month had its own.</p>
+    </div>
+    <table><thead class="hush"><tr><th scope="col">Moon</th><th scope="col">Day</th><th scope="col">Time</th></tr></thead><tbody data-full><tr><td colspan="3">Your browser works this list out. It needs JavaScript for that.</td></tr></tbody></table>
+  </section>
+
+  <section class="back" id="back" data-ground="dark" aria-labelledby="back-title">
+    <figure>
+      <img src="images/back.webp" alt="The back of the watch: the movement behind glass, and around it a wide ring of brushed steel with an engraving" width="1700" height="1700" loading="lazy">
+      <svg viewBox="0 0 1000 1000" aria-hidden="true"><defs><path id="ring" d="M301 500A199 199 0 0 1 699 500"/></defs>
+        <text class="glint" transform="translate(0 1.3)"><textPath href="#ring" startOffset="50%" text-anchor="middle" data-cut>July 20, 1969</textPath></text>
+        <text><textPath href="#ring" startOffset="50%" text-anchor="middle" data-cut>July 20, 1969</textPath></text>
+        <g transform="translate(500 706) scale(15)"><circle class="rim" r="1"/><path data-cut-moon d="M0 0"/></g></svg>
+    </figure>
+    <div>
+      <h2 id="back-title">Room for one night</h2>
+      <p>We leave the ring on the back empty. A birth, a crossing, a yes: we engrave the date, and under it the moon of that night.</p>
+      <p class="field"><label for="b-text">What should it say?</label><input id="b-text" type="text" maxlength="28" value="July 20, 1969" autocomplete="off" data-text></p>
+    </div>
+  </section>
+
+  <section class="making" id="making" data-ground="dark" aria-labelledby="making-title">
+    <img src="images/engrave.webp" alt="A graving tool lifts a thin curl of gold from one of the two moons on the blue disc" width="2000" height="1117" loading="lazy">
+    <div>
+      <h2 id="making-title">Two moons, cut by hand</h2>
+      <p>One is in the window while the other waits behind the dial. Cutting both takes a day and a half, so there are about sixty watches a year.</p>
+    </div>
+  </section>
+
+  <section class="questions" id="questions" data-ground="light" aria-labelledby="questions-title">
+    <h2 id="questions-title">Good questions</h2>
+    <div>
+      <details open><summary>What if it stops?</summary><p>Wind it, set the time, and press the small button on the side of the case once for each day since the last full moon. The list above tells you when that was.</p></details>
+      <details><summary>Is it also right in Sydney?</summary><p>Yes. The moon is the same age everywhere on earth. South of the equator it only stands on its head.</p></details>
+      <details><summary>Does it get along with water?</summary><p>With rain and with washing hands. Take it off before you swim.</p></details>
+      <details><summary>How big is it?</summary><p>38 millimeters across and 9.4 high, 61 grams with the strap. It fits wrists from 15 to 20 centimeters.</p></details>
+      <details><summary>What does a service cost?</summary><p>€380, every six or seven years. We take it apart, clean it, oil it, and send it back with the moon already set.</p></details>
+    </div>
+  </section>
+
+  <section class="order" id="order" data-ground="dark" aria-labelledby="order-title">
+    <div>
+      <h2 id="order-title">Order an&nbsp;Epact</h2>
+      <p>€6,400 with the engraving. It takes five months. You pay nothing before we have written back to you with a date.</p>
+      <ul><li><a data-contact="email"></a></li><li><a data-contact="phone"></a></li></ul>
+    </div>
+    <form data-enquiry="Order" action="#order" method="post">
+      <p><label for="f-night">Your night</label><input id="f-night" name="night" type="date" min="1900-01-01" max="2100-12-31" data-date></p>
+      <p><label for="f-cut">Engraving</label><input id="f-cut" name="engraving" type="text" maxlength="28" autocomplete="off" data-text></p>
+      <p><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required></p>
+      <p><label for="f-email">Your email</label><input id="f-email" name="email" type="email" autocomplete="email" inputmode="email" required></p>
+      <p class="wide"><label for="f-text">Anything we should know? (optional)</label><textarea id="f-text" name="message" rows="2"></textarea></p>
+      <p class="trap" aria-hidden="true"><label for="f-web">Website</label><input id="f-web" name="website" tabindex="-1" autocomplete="off"></p>
+      <p class="wide send"><button class="button" type="submit">Send my order</button> <span class="answer" data-answer role="status"></span></p>
+    </form>
+  </section>
+</main>
+
+<footer class="foot" data-ground="dark">
+  <div class="rise" data-rise></div>
+  <p class="last" aria-hidden="true">Epact</p>
+  <p class="means" data-means>An epact is the age of the moon on the first of January.</p>
+  <div class="small">
+    <ul><li><a data-contact="instagram">Instagram</a></li><li><a data-contact="youtube">YouTube</a></li></ul>
+    <p data-note>Epact is a fictional brand, made as a demonstration website.</p>
+  </div>
+</footer>
+
+<script src="js/settings.js"></script>
+<script src="film/film.js"></script>
+<script src="js/film.js"></script>
+<script src="js/moon.js"></script>
+<script src="js/form.js"></script>
+<script src="js/site.js"></script>
+</body>
+</html>

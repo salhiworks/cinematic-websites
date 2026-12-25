@@ -1,0 +1,9 @@
+{
+  "name": "film-helpers",
+  "private": true,
+  "description": "Used only by tools/media.mjs, only when a film or a picture is replaced. Not part of the website.",
+  "dependencies": {
+    "@ffmpeg-installer/ffmpeg": "1.1.0",
+    "sharp": "0.35.6"
+  }
+}
